@@ -1,0 +1,2344 @@
+Version=6
+# Alterar essa configuração definirá a opção avançada "Multiplicador de População". Padrão=Normal
+    -- 1 = Insano
+    -- 2 = Muito Alto
+    -- 3 = Alto
+    -- 4 = Normal
+    -- 5 = Baixo
+    -- 6 = Nenhum
+Zombies=4
+
+# How zombies are distributed across the map. Padrão=Foco Urbano
+    -- 1 = Foco Urbano
+    -- 2 = Foco Uniforme
+Distribution=1
+
+# Controls whether some randomization is applied to zombie distribution.
+ZombieVoronoiNoise=true
+
+# Define a frequência com que novos zumbis aparecerão no mundo. Padrão=None
+    -- 1 = High
+    -- 2 = Normal
+    -- 3 = Low
+    -- 4 = None
+ZombieRespawn=4
+
+# Zombie allowed to migrate to empty cells.
+ZombieMigrate=true
+
+# Padrão=1 Hour, 30 Minutes
+    -- 1 = 15 Minutos
+    -- 2 = 30 Minutos
+    -- 3 = 1 Hora
+    -- 4 = 1 Hour, 30 Minutes
+    -- 5 = 2 Horas
+    -- 6 = 3 Horas
+    -- 7 = 4 Horas
+    -- 8 = 5 Horas
+    -- 9 = 6 Horas
+    -- 10 = 7 Horas
+    -- 11 = 8 Horas
+    -- 12 = 9 Horas
+    -- 13 = 10 Horas
+    -- 14 = 11 Horas
+    -- 15 = 12 Horas
+    -- 16 = 13 Horas
+    -- 17 = 14 Horas
+    -- 18 = 15 Horas
+    -- 19 = 16 Horas
+    -- 20 = 17 Horas
+    -- 21 = 18 Horas
+    -- 22 = 19 Horas
+    -- 23 = 20 Horas
+    -- 24 = 21 Horas
+    -- 25 = 22 Horas
+    -- 26 = 23 Horas
+    -- 27 = Tempo Real
+DayLength=4
+
+StartYear=1
+
+# Month in which the game starts. Padrão=Julho
+    -- 1 = Janeiro
+    -- 2 = Fevereiro
+    -- 3 = Março
+    -- 4 = Abril
+    -- 5 = Maio
+    -- 6 = Junho
+    -- 7 = Julho
+    -- 8 = Agosto
+    -- 9 = Setembro
+    -- 10 = Outubro
+    -- 11 = Novembro
+    -- 12 = Dezembro
+StartMonth=7
+
+# Day of the month in which the games starts.
+StartDay=9
+
+# Hour of the day in which the game starts. Padrão=09:00
+    -- 1 = 07:00
+    -- 2 = 09:00
+    -- 3 = 12:00
+    -- 4 = 14:00
+    -- 5 = 17:00
+    -- 6 = 19:00
+    -- 7 = 00:00
+    -- 8 = 02:00
+    -- 9 = 05:00
+StartTime=2
+
+# Whether the time of day changes naturally, or it's always day/night. Padrão=Normal
+    -- 1 = Normal
+    -- 2 = Endless Day
+    -- 3 = Endless Night
+DayNightCycle=1
+
+# Whether weather changes or remains at a single state. Padrão=Normal
+    -- 1 = Normal
+    -- 2 = No Weather
+    -- 3 = Endless Rain
+    -- 4 = Endless Storm
+    -- 5 = Endless Snow
+    -- 6 = Endless Blizzard
+ClimateCycle=1
+
+# Whether fog occurs naturally, never occurs, or is always present. Padrão=Normal
+    -- 1 = Normal
+    -- 2 = No Fog
+    -- 3 = Endless Fog
+FogCycle=1
+
+# How long after the default start date (July 9, 1993) that plumbing fixtures (eg. sinks) stop being infinite sources of water. Padrão=0-30 Dias
+    -- 1 = Instantâneo
+    -- 2 = 0-30 Dias
+    -- 3 = 0-2 Meses
+    -- 4 = 0-6 Meses
+    -- 5 = 0-1 Ano
+    -- 6 = 0-5 Anos
+    -- 7 = 2-6 Meses
+    -- 8 = 6-12 Meses
+    -- 9 = Disabled
+WaterShut=2
+
+# How long after the default start date (July 9, 1993) that the world's electricity turns off for good. Padrão=14 - 30 Days
+    -- 1 = Instant
+    -- 2 = 14 - 30 Days
+    -- 3 = 14 Days - 2 Months
+    -- 4 = 14 Days - 6 Months
+    -- 5 = 14 Days - 1 Year
+    -- 6 = 14 Days - 5 Years
+    -- 7 = 2 - 6 Months
+    -- 8 = 6 - 12 Months
+    -- 9 = Disabled
+ElecShut=2
+
+# How long alarm batteries can last for after the power shuts off. Padrão=0-30 Dias
+    -- 1 = Instantâneo
+    -- 2 = 0-30 Dias
+    -- 3 = 0-2 Meses
+    -- 4 = 0-6 Meses
+    -- 5 = 0-1 Ano
+    -- 6 = 0-5 Anos
+AlarmDecay=2
+
+# How long after the default start date (July 9, 1993) that plumbing fixtures (eg. sinks) stop being infinite sources of water. Mínimo = -1 Máximo = 2147483647 Padrão = 14
+WaterShutModifier=14
+
+# How long after the default start date (July 9, 1993) that the world's electricity turns off for good. Mínimo = -1 Máximo = 2147483647 Padrão = 14
+ElecShutModifier=14
+
+# How long alarm batteries can last for after the power shuts off. Mínimo = -1 Máximo = 2147483647 Padrão = 14
+AlarmDecayModifier=14
+
+# Any food that can rot or spoil. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.80
+FoodLootNew=0.8
+
+# All other items that can be read, including books, fliers, and newspapers. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+LiteratureLootNew=0.6
+
+# Books that provide skill XP multipliers. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+SkillBookLoot=0.6
+
+# Items that teach recipes. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+RecipeResourceLoot=0.6
+
+# Medicine, bandages and first aid tools. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+MedicalLootNew=0.6
+
+# Fishing Rods, Tents, camping gear etc. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+SurvivalGearsLootNew=0.6
+
+# Canned and dried food, beverages. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+CannedFoodLootNew=0.6
+
+# Weapons that are not tools in other categories. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+WeaponLootNew=0.6
+
+# Also includes weapon attachments. Mínimo = 0.00 Máximo = 4.00 Padrão = 1.20
+RangedWeaponLootNew=1.2
+
+# Loose ammo, boxes and magazines. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+AmmoLootNew=0.6
+
+# Vehicle parts and the tools needed to install them. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+MechanicsLootNew=0.6
+
+# Everything else. Also affects foraging for all items in Town/Road zones. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.80
+OtherLootNew=0.8
+
+# All wearable items that are not containers. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+ClothingLootNew=0.6
+
+# Backpacks and other wearable/equippable containers, eg. cases. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+ContainerLootNew=0.6
+
+# Keys for buildings/cars, key rings, and locks. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.40
+KeyLootNew=0.4
+
+# VHS tapes and CDs. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+MediaLootNew=0.6
+
+# Spiffo items, plushies, and other collectible keepsake items eg. Photos. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+MementoLootNew=0.6
+
+# Items that are used in cooking, including those (eg. knives) which can be weapons. Does not include food. Includes both usable and unusable items. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+CookwareLootNew=0.6
+
+# Items and weapons that are used as ingredients for crafting or building. This is a general category that does not include items belonging to other categories such as Cookware or Medical. Does not include Tools. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+MaterialLootNew=0.6
+
+# Items and weapons which are used in both animal and plant agriculture, such as Seeds, Trowels, or Shovels. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+FarmingLootNew=0.6
+
+# Items and weapons which are Tools but don't fit in other categories such as Mechanics or Farming. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.60
+ToolLootNew=0.6
+
+# <BHC> [!] It is recommended that you DO NOT change this. [!] <RGB:1,1,1>   Can be used to adjust the number of rolls made on loot tables when spawning loot. Will not reduce the number of rolls below 1. Can negatively affect performance if set to high values. It is highly recommended that this not be changed. Mínimo = 0.10 Máximo = 100.00 Padrão = 1.00
+RollsMultiplier=1.0
+
+# A comma-separated list of item types that won't spawn as ordinary loot.
+LootItemRemovalList=
+
+# If enabled, items on the Loot Item Removal List, or that have their rarity set to 'None', will not spawn in randomised world stories.
+RemoveStoryLoot=false
+
+# If enabled, items on the Loot Item Removal List, or that have their rarity set to 'None', will not spawn worn by, or attached to, zombies.
+RemoveZombieLoot=false
+
+# If greater than 0, the spawn of loot is increased relative to the number of nearby zombies,  with the effect multiplied by this number. Mínimo = 0 Máximo = 20 Padrão = 0
+ZombiePopLootEffect=0
+
+# Mínimo = 0.00 Máximo = 0.20 Padrão = 0.05
+InsaneLootFactor=0.05
+
+# Mínimo = 0.05 Máximo = 0.60 Padrão = 0.20
+ExtremeLootFactor=0.2
+
+# Mínimo = 0.20 Máximo = 1.00 Padrão = 0.60
+RareLootFactor=0.6
+
+# Mínimo = 0.60 Máximo = 2.00 Padrão = 1.00
+NormalLootFactor=1.0
+
+# Mínimo = 1.00 Máximo = 3.00 Padrão = 2.00
+CommonLootFactor=2.0
+
+# Mínimo = 2.00 Máximo = 4.00 Padrão = 3.00
+AbundantLootFactor=3.0
+
+# Controla a condição global da temperatura. Padrão=Normal
+    -- 1 = Muito Frio
+    -- 2 = Frio
+    -- 3 = Normal
+    -- 4 = Quente
+    -- 5 = Muito Quente
+Temperature=3
+
+# Controla a frequência com que ocorrerá chuvas e tempestades. Padrão=Normal
+    -- 1 = Bem Seco
+    -- 2 = Seco
+    -- 3 = Normal
+    -- 4 = Chuvoso
+    -- 5 = Bem Chuvoso
+Rain=3
+
+# Número de dias até que a natureza esteja completamente desenvolvida. Padrão=Lento (200 Dias)
+    -- 1 = Muito Rápido (20 Dias)
+    -- 2 = Rápido (50 Dias)
+    -- 3 = Normal (100 Dias)
+    -- 4 = Lento (200 Dias)
+    -- 5 = Muito Lento (500 Dias)
+ErosionSpeed=4
+
+# Número de dias até que a natureza esteja completamente desenvolvida. -1 significa nunca crescer. Zero significa usar a opção "Velocidade da Erosão". Máximo = 36,500 (100 anos). Mínimo = -1 Máximo = 36500 Padrão = 0
+ErosionDays=0
+
+# Controla a velocidade de crescimento da plantação. Padrão=Normal
+    -- 1 = Muito Rápido
+    -- 2 = Rápido
+    -- 3 = Normal
+    -- 4 = Lento
+    -- 5 = Muito Lento
+Farming=3
+
+# Controla o tempo que leva para o alimento se decompor em uma composteira. Padrão=2 Semanas
+    -- 1 = 1 Semana
+    -- 2 = 2 Semanas
+    -- 3 = 3 Semanas
+    -- 4 = 4 Semanas
+    -- 5 = 6 Semanas
+    -- 6 = 8 Semanas
+    -- 7 = 10 Semanas
+    -- 8 = 12 Semanas
+CompostTime=2
+
+# Define o quão rápido a fome, a sede e a fadiga do personagem irão decair. Padrão=Normal
+    -- 1 = Muito Rápido
+    -- 2 = Rápido
+    -- 3 = Normal
+    -- 4 = Lento
+    -- 5 = Muito Lento
+StatsDecrease=3
+
+# Controla a abundância da Pescaria e da Coleta. Padrão=Normal
+    -- 1 = Muito Ruim
+    -- 2 = Ruim
+    -- 3 = Normal
+    -- 4 = Abundante
+    -- 5 = Muito Abundante
+NatureAbundance=3
+
+# How likely the player is to activate a house alarm when breaking into a new house. Padrão=Algumas Vezes
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+Alarm=4
+
+# Define com que frequência as casas e construções recém-descobertas estarão trancadas. Padrão=Muito Frequentemente
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+LockedHouses=6
+
+# Inicia com salgadinho, garrafa de água, mochila escolar, taco de beisebol e um martelo em seu inventário.
+StarterKit=false
+
+# O valor nutricional dos alimentos afetarão a condição do jogador.
+Nutrition=true
+
+# Define o tempo que os alimentos irão estragar dentro ou fora da geladeira. Padrão=Normal
+    -- 1 = Muito Rápido
+    -- 2 = Rápido
+    -- 3 = Normal
+    -- 4 = Devagar
+    -- 5 = Muito Devagar
+FoodRotSpeed=3
+
+# Define o nível de eficiência da geladeira. Padrão=Normal
+    -- 1 = Muito Baixo
+    -- 2 = Baixo
+    -- 3 = Normal
+    -- 4 = Alto
+    -- 5 = Muito Alto
+    -- 6 = No decay
+FridgeFactor=3
+
+# Se acima de 0, os itens não ressurgirão nos recipientes que foram looteados dentro desse tempo *em horas* de jogo. Mínimo = 0 Máximo = 2147483647 Padrão = 0
+SeenHoursPreventLootRespawn=0
+
+# When greater than 0, after X hours, all containers in towns and trailer parks in the world will respawn loot. To spawn loot a container must have been looted at least once. Loot respawn is not impacted by visibility or subsequent looting. Mínimo = 0 Máximo = 2147483647 Padrão = 0
+HoursForLootRespawn=0
+
+# Containers with a number of items greater, or equal to, this setting will not respawn. Mínimo = 0 Máximo = 2147483647 Padrão = 5
+MaxItemsForLootRespawn=5
+
+# Items will not respawn in buildings that players have barricaded or built in.
+ConstructionPreventsLootRespawn=true
+
+# Lista de itens, separados por vírgula, que serão removidos após o tempo definido em "Tempo de Despawn".
+WorldItemRemovalList=Base.Hat, Base.Glasses, Base.Maggots, Base.Slug, Base.Slug2, Base.Snail, Base.Worm, Base.Dung_Mouse, Base.Dung_Rat
+
+# Número *em horas* antes do item ser removido, contado a partir do momento em que é colocado no chão. Os itens são removidos assim que a área do mapa é carregada. Quando zero, estes não serão removidos. Mínimo = 0.00 Máximo = 2147483647.00 Padrão = 24.00
+HoursForWorldItemRemoval=24.0
+
+# Se marcado, os itens que *não* estiverem na lista serão removidos.
+ItemRemovalListBlacklistToggle=false
+
+# Isso afetará o início da erosão do mundo e a validade dos alimentos. Padrão=0
+    -- 1 = 0
+    -- 2 = 1
+    -- 3 = 2
+    -- 4 = 3
+    -- 5 = 4
+    -- 6 = 5
+    -- 7 = 6
+    -- 8 = 7
+    -- 9 = 8
+    -- 10 = 9
+    -- 11 = 10
+    -- 12 = 11
+    -- 13 = 12
+TimeSinceApo=1
+
+# Influencia na quantidade de água que o cultivo precisa por dia e a capacidade de evitar pragas. Padrão=Normal
+    -- 1 = Muito Alto
+    -- 2 = Alto
+    -- 3 = Normal
+    -- 4 = Baixo
+    -- 5 = Muito Baixo
+PlantResilience=3
+
+# Influenciará na quantidade de vegetais que uma planta produzirá. Padrão=Normal
+    -- 1 = Very Poor
+    -- 2 = Poor
+    -- 3 = Normal
+    -- 4 = Abundant
+    -- 5 = Very Abundant
+PlantAbundance=3
+
+# Tempo de recuperação do cansaço causado por diversas ações. Padrão=Normal
+    -- 1 = Muito Rápido
+    -- 2 = Rápido
+    -- 3 = Normal
+    -- 4 = Lento
+    -- 5 = Muito Lento
+EndRegen=3
+
+# Frequência com que helicópteros aparecerão na área. Padrão=Uma Vez
+    -- 1 = Nunca
+    -- 2 = Uma Vez
+    -- 3 = Algumas Vezes
+    -- 4 = Frequentemente
+Helicopter=2
+
+# Frequência com que eventos que atraem zumbis ocorrerão, como por exemplo som de tiros. Padrão=Algumas Vezes
+    -- 1 = Nunca
+    -- 2 = Algumas Vezes
+    -- 3 = Frequentemente
+MetaEvent=2
+
+# Controla os eventos que ocorrerão enquanto o jogador estiver dormindo. Padrão=Nunca
+    -- 1 = Nunca
+    -- 2 = Algumas Vezes
+    -- 3 = Frequentemente
+SleepingEvent=1
+
+# Quanto consumirá de combustível a cada hora de jogo. Mínimo = 0.00 Máximo = 100.00 Padrão = 0.10
+GeneratorFuelConsumption=0.1
+
+# Aumenta/Reduz a chance de geradores elétricos aparecerem no mapa. Padrão=Frequentemente
+    -- 1 = Extremamente Raro
+    -- 2 = Raro
+    -- 3 = Algumas Vezes
+    -- 4 = Frequentemente
+    -- 5 = Muito Frequentemente
+    -- 6 = Common
+    -- 7 = Abundant
+GeneratorSpawning=4
+
+# Influencia na chance que um mapa encontrado haverá anotações deixadas por um sobrevivente. Padrão=Algumas Vezes
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+AnnotatedMapChance=4
+
+# Adiciona pontos extras de traços para serem usados durante a criação do personagem. Mínimo = -100 Máximo = 100 Padrão = 0
+CharacterFreePoints=0
+
+# Adiciona resistência extra, contra dano de zumbis, nas construções feitas por jogadores. Padrão=Normal
+    -- 1 = Muito Baixo
+    -- 2 = Baixo
+    -- 3 = Normal
+    -- 4 = Alto
+    -- 5 = Muito Alto
+ConstructionBonusPoints=3
+
+# Controla a luminosidade do mapa durante a noite. Padrão=Normal
+    -- 1 = Completamente Escuro
+    -- 2 = Escuro
+    -- 3 = Normal
+    -- 4 = Claro
+NightDarkness=3
+
+# Define quanto tempo levará para alternar da noite para o dia. Padrão=Normal
+    -- 1 = Sempre Noite
+    -- 2 = Longo
+    -- 3 = Normal
+    -- 4 = Curto
+    -- 5 = Sempre Dia
+NightLength=3
+
+# Ativa ou desativa a chance de fraturas em partes do corpo quando o sobrevivente recebe impactos fortes, danos de zumbis e quedas.
+BoneFracture=true
+
+# Aumenta ou diminui o impacto das lesões que acontecem em seu corpo, assim como seu tempo de cura. Padrão=Normal
+    -- 1 = Baixo
+    -- 2 = Normal
+    -- 3 = Alto
+InjurySeverity=2
+
+# Quanto tempo levará para que cadáveres de zumbis desapareçam. Mínimo = -1.00 Máximo = 2147483647.00 Padrão = 216.00
+HoursForCorpseRemoval=216.0
+
+# Controla o impacto que cadáveres em decomposição próximos ao jogador causem efeitos na saúde e humor. Padrão=Normal
+    -- 1 = Nenhum
+    -- 2 = Baixo
+    -- 3 = Normal
+    -- 4 = Alto
+    -- 5 = Insane
+DecayingCorpseHealthImpact=3
+
+# Whether nearby "living" zombies have the same impact on the player's health and emotions.
+ZombieHealthImpact=false
+
+# Quantidade de sangue será derramado no chão e paredes. Padrão=Normal
+    -- 1 = Nenhum
+    -- 2 = Baixo
+    -- 3 = Normal
+    -- 4 = Alto
+    -- 5 = Extremo
+BloodLevel=3
+
+# Define a velocidade em que as roupas se degradarão, ficar sujas e ensanguentadas. Padrão=Normal
+    -- 1 = Desabilitado
+    -- 2 = Devagar
+    -- 3 = Normal
+    -- 4 = Rápido
+ClothingDegradation=3
+
+# If fires spread when started.
+FireSpread=true
+
+# Número de dias de jogo para que o alimento podre seja removido do mapa. -1 significa que nunca serão removidos. Mínimo = -1 Máximo = 2147483647 Padrão = -1
+DaysForRottenFoodRemoval=-1
+
+# Se habilitado, geradores irão funcionar no lado de fora das construções permitindo que, por exemplo, energizem as bombas de combustíveis.
+AllowExteriorGenerator=true
+
+# Controla a intensidade máxima da neblina. Padrão=Normal
+    -- 1 = Normal
+    -- 2 = Moderado
+    -- 3 = Baixo
+    -- 4 = None
+MaxFogIntensity=1
+
+# Controla a intensidade máxima da chuva. Padrão=Normal
+    -- 1 = Normal
+    -- 2 = Moderado
+    -- 3 = Baixo
+MaxRainFxIntensity=1
+
+# Se desabilitado, a neve não acumulará no chão mas ainda ficará visível em vegetações e telhados.
+EnableSnowOnGround=true
+
+# Impede de andar enquanto ataca corpo a corpo.
+AttackBlockMovements=true
+
+# Aumenta/Diminui a probabilidade de descobrir refúgios aleatórios pelo mapa: lugares queimados, com diversos itens, sobreviventes mortos, etc. Padrão=Raro
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+    -- 7 = Always Tries
+SurvivorHouseChance=3
+
+# The chance of road stories (eg. police roadblocks) spawning. Padrão=Raro
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+    -- 7 = Always Tries
+VehicleStoryChance=3
+
+# The chance of stories specific to map zones (eg. a campsite in a forest) spawning. Padrão=Raro
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+    -- 7 = Always Tries
+ZoneStoryChance=3
+
+# Allows you to select from every piece of clothing in the game when customizing your character
+AllClothesUnlocked=false
+
+# se desativado, o jogador não será alertado quando tiver água contaminada em algum recipiente.
+EnableTaintedWaterText=true
+
+# Permite o spawn de veículos.
+EnableVehicles=true
+
+# Controla a frequência com que veículos surgem no mapa. Padrão=Baixo
+    -- 1 = Nenhum
+    -- 2 = Muito Baixo
+    -- 3 = Baixo
+    -- 4 = Normal
+    -- 5 = Alto
+CarSpawnRate=3
+
+# Aumenta ou reduz o multiplicador de intensidade do som do motor em geral. Mínimo = 0.00 Máximo = 100.00 Padrão = 1.00
+ZombieAttractionMultiplier=1.0
+
+# Controla se os veículos estarão trancados ou não, precisarão de chaves para ignição, etc.
+VehicleEasyUse=false
+
+# Controla quanta gasolina haverá em carros recém-descobertos. Padrão=Baixo
+    -- 1 = Muito Baixo
+    -- 2 = Baixo
+    -- 3 = Normal
+    -- 4 = Alto
+    -- 5 = Muito Alto
+    -- 6 = Cheio
+InitialGas=2
+
+# If enabled, gas pumps will never run out of fuel
+FuelStationGasInfinite=false
+
+# The minimum amount of gasoline that can spawn in gas pumps. Check the "Advanced" box below to use a custom amount. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.00
+FuelStationGasMin=0.0
+
+# The maximum amount of gasoline that can spawn in gas pumps. Check the "Advanced" box below to use a custom amount. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.80
+FuelStationGasMax=0.8
+
+# The chance, as a percentage, that individual gas pumps will initially have no fuel. Mínimo = 0 Máximo = 100 Padrão = 20
+FuelStationGasEmptyChance=20
+
+# How likely cars will be locked Padrão=Algumas Vezes
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+LockedCar=4
+
+# Quanto de gasolina os veículos consumirão. Mínimo = 0.00 Máximo = 100.00 Padrão = 1.00
+CarGasConsumption=1.0
+
+# Condição geral dos veículos descobertos no mapa. Padrão=Normal
+    -- 1 = Muito Baixo
+    -- 2 = Baixo
+    -- 3 = Normal
+    -- 4 = Alto
+    -- 5 = Muito Alto
+CarGeneralCondition=3
+
+# Controla a quantidade de danos causados nos veículos em uma batida. Padrão=Normal
+    -- 1 = Muito Baixo
+    -- 2 = Baixo
+    -- 3 = Normal
+    -- 4 = Alto
+    -- 5 = Muito Alto
+CarDamageOnImpact=3
+
+# Dano recebido pelo jogador ao ser atropelado por um carro. Padrão=Nenhum
+    -- 1 = Nenhum
+    -- 2 = Baixo
+    -- 3 = Normal
+    -- 4 = Alto
+    -- 5 = Muito Alto
+DamageToPlayerFromHitByACar=1
+
+# Habilita ou desabilita o surgimento de congestionamento de carros nas estradas principais do mapa.
+TrafficJam=true
+
+# Frequência com que carros serão encontrados com alarme. Padrão=Raro
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+CarAlarm=3
+
+# Habilita ou desabilita danos que jogadores sofrem de um carro em um acidente.
+PlayerDamageFromCrash=true
+
+# Quantas horas, em jogo, uma sirene ficará tocando antes de desligar automaticamente. Mínimo = 0.00 Máximo = 168.00 Padrão = 0.00
+SirenShutoffHours=0.0
+
+# Controla as chances de encontrar um carro com gasolina no tanque. Padrão=Normal
+    -- 1 = Baixo
+    -- 2 = Normal
+    -- 3 = Alto
+ChanceHasGas=2
+
+# Permite que o jogador encontre um carro de sobrevivente que foi bem conservado depois da pandemia. Padrão=Baixo
+    -- 1 = None
+    -- 2 = Baixo
+    -- 3 = Normal
+    -- 4 = Alto
+RecentlySurvivorVehicles=2
+
+# Quando habilitado, certas armas brancas poderão atingir diversos zumbis em um único acerto.
+MultiHitZombies=false
+
+# Chance de ser mordido quando um zumbi atacar pelas costas. Padrão=Alto
+    -- 1 = Baixo
+    -- 2 = Médio
+    -- 3 = Alto
+RearVulnerability=3
+
+# If zombies will head towards the sound of vehicle sirens.
+SirenEffectsZombies=true
+
+# Speed at which animals stats (hunger, thirst etc.) reduce. Padrão=Normal
+    -- 1 = Ultra Fast
+    -- 2 = Very Fast
+    -- 3 = Fast
+    -- 4 = Normal
+    -- 5 = Slow
+    -- 6 = Very Slow
+AnimalStatsModifier=4
+
+# Speed at which animals stats (hunger, thirst etc.) reduce while in meta. Padrão=Normal
+    -- 1 = Ultra Fast
+    -- 2 = Very Fast
+    -- 3 = Fast
+    -- 4 = Normal
+    -- 5 = Slow
+    -- 6 = Very Slow
+AnimalMetaStatsModifier=4
+
+# How long animals will be pregnant for before giving birth. Padrão=Normal
+    -- 1 = Ultra Fast
+    -- 2 = Very Fast
+    -- 3 = Fast
+    -- 4 = Normal
+    -- 5 = Slow
+    -- 6 = Very Slow
+AnimalPregnancyTime=4
+
+# Speed at which animals age. Padrão=Normal
+    -- 1 = Ultra Fast
+    -- 2 = Very Fast
+    -- 3 = Fast
+    -- 4 = Normal
+    -- 5 = Slow
+    -- 6 = Very Slow
+AnimalAgeModifier=4
+
+# Padrão=Normal
+    -- 1 = Ultra Fast
+    -- 2 = Very Fast
+    -- 3 = Fast
+    -- 4 = Normal
+    -- 5 = Slow
+    -- 6 = Very Slow
+AnimalMilkIncModifier=4
+
+# Padrão=Normal
+    -- 1 = Ultra Fast
+    -- 2 = Very Fast
+    -- 3 = Fast
+    -- 4 = Normal
+    -- 5 = Slow
+    -- 6 = Very Slow
+AnimalWoolIncModifier=4
+
+# The chance of finding animals in farm. Padrão=Often
+    -- 1 = Never
+    -- 2 = Extremely Rare
+    -- 3 = Rare
+    -- 4 = Sometimes
+    -- 5 = Often
+    -- 6 = Very Often
+    -- 7 = Always
+AnimalRanchChance=5
+
+# The number of hours grass will regrow after being  eaten by an animal or cut by the player. Mínimo = 1 Máximo = 9999 Padrão = 240
+AnimalGrassRegrowTime=240
+
+# If a meta (ie. not actually visible in-game) fox may attack  your chickens if the hutch's door is left open at night.
+AnimalMetaPredator=false
+
+# If animals with a mating season will respect it.  Otherwise they can reproduce/lay eggs all year round.
+AnimalMatingSeason=true
+
+# How long before baby animals will hatch from eggs. Padrão=Normal
+    -- 1 = Ultra Fast
+    -- 2 = Very Fast
+    -- 3 = Fast
+    -- 4 = Normal
+    -- 5 = Slow
+    -- 6 = Very Slow
+AnimalEggHatch=4
+
+# If true, animal calls will attract nearby zombies.
+AnimalSoundAttractZombies=true
+
+# The chance of animals leaving tracks. Padrão=Algumas Vezes
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+AnimalTrackChance=4
+
+# The chance of creating a path for animals to be hunted. Padrão=Algumas Vezes
+    -- 1 = Nunca
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+AnimalPathChance=4
+
+# The frequency and intensity of eg. rats in infested buildings. Mínimo = 0 Máximo = 50 Padrão = 25
+MaximumRatIndex=25
+
+# How long it takes for the Maximum Vermin Index to be reached. Mínimo = 0 Máximo = 365 Padrão = 90
+DaysUntilMaximumRatIndex=90
+
+# If a piece of media hasn't been fully seen or read, this setting determines whether it's displayed fully, displayed as "???", or hidden completely. Padrão=Completely hidden
+    -- 1 = Fully revealed
+    -- 2 = Shown as ???
+    -- 3 = Completely hidden
+MetaKnowledge=3
+
+# If true, you will be able to see any recipes that can be done with a station, even if you haven't learnt them yet.
+SeeNotLearntRecipe=true
+
+# If a building has more than this amount of rooms it will not be looted. Mínimo = 0 Máximo = 200 Padrão = 50
+MaximumLootedBuildingRooms=50
+
+# O jogador é capaz de envenenar alimentos. Padrão=Sim
+    -- 1 = Sim
+    -- 2 = Não
+    -- 3 = Somente o envenenamento por água sanitária é desativado
+EnablePoisoning=1
+
+# If/when maggots can spawn in corpses. Padrão=Em cádaveres e ao redor deles
+    -- 1 = Em cádaveres e ao redor deles
+    -- 2 = Apenas em cadáveres
+    -- 3 = Nunca
+MaggotSpawn=1
+
+# Quanto maior o valor, mais tempo as lâmpadas duram antes de quebrar. Se 0, as lâmpadas nunca irão quebrar. Não afeta as lâmpadas de faróis do veículo. Mínimo = 0.00 Máximo = 1000.00 Padrão = 2.00
+LightBulbLifespan=2.0
+
+# The abundance of fish in rivers and lakes. Padrão=Poor
+    -- 1 = Very Poor
+    -- 2 = Poor
+    -- 3 = Normal
+    -- 4 = Abundant
+    -- 5 = Very Abundant
+FishAbundance=2
+
+# When a skill is at this level or above, television/VHS/other media  will not provide XP for it. Mínimo = 0 Máximo = 10 Padrão = 3
+LevelForMediaXPCutoff=3
+
+# When a skill is at this level or above, scrapping furniture does not provide XP for the relevant skill. Does not apply to Electrical. Mínimo = 0 Máximo = 10 Padrão = 0
+LevelForDismantleXPCutoff=0
+
+# Number of days before old blood splats are removed. Removal happens when map chunks are loaded. 0 means they will never disappear. Mínimo = 0 Máximo = 365 Padrão = 0
+BloodSplatLifespanDays=0
+
+# Number of days before one can benefit from reading previously read literature items. Mínimo = 1 Máximo = 365 Padrão = 45
+LiteratureCooldown=45
+
+# If there are diminishing returns on bonus trait points provided from selecting multiple negative traits. Padrão=None
+    -- 1 = None
+    -- 2 = 1 point penalty for every 3 negative traits selected
+    -- 3 = 1 point penalty for every 2 negative traits selected
+    -- 4 = 1 point penalty for every negative trait selected after the first
+NegativeTraitsPenalty=1
+
+# The number of in-game minutes it takes to read one page of a skill book. Mínimo = 0.00 Máximo = 60.00 Padrão = 2.00
+MinutesPerPage=2.0
+
+# When enabled, crops and herbs grown inside buildings will die. Does not affect houseplants.
+KillInsideCrops=true
+
+# When enabled, the growth of plants is affected by seasons.
+PlantGrowingSeasons=true
+
+# <BHC> [!] It is recommended that you DO NOT change this. Changing this can result in performance issues. [!] <RGB:1,1,1>   When enabled, dirt can be placed, and farming performed on other than the ground level.
+PlaceDirtAboveground=false
+
+# The speed of plant growth. Mínimo = 0.10 Máximo = 100.00 Padrão = 1.00
+FarmingSpeedNew=1.0
+
+# The abundance of harvested crops. Mínimo = 0.10 Máximo = 10.00 Padrão = 1.00
+FarmingAmountNew=1.0
+
+# The chance that any building will already be looted when found. Check the "Advanced" box below to use a custom number. Mínimo = 0 Máximo = 200 Padrão = 25
+MaximumLooted=25
+
+# How long it takes for Maximum Looted Building Chance to be reached. Mínimo = 0 Máximo = 3650 Padrão = 90
+DaysUntilMaximumLooted=90
+
+# The chance that any rural building will already be looted when found. Check the "Advanced" box below to use a custom number. Mínimo = 0.00 Máximo = 2.00 Padrão = 0.50
+RuralLooted=0.5
+
+# The maximum loot that won't spawn when Days Until Maximum Diminished Loot is reached. Check the "Advanced" box below to use an exact percentage. Mínimo = 0 Máximo = 100 Padrão = 20
+MaximumDiminishedLoot=20
+
+# How long it takes for Maximum Diminished Loot Percentage to be reached. Mínimo = 0 Máximo = 3650 Padrão = 3650
+DaysUntilMaximumDiminishedLoot=3650
+
+# Functions as a multiplier when applying muscle strain from swinging weapons or carrying heavy loads. Mínimo = 0.00 Máximo = 10.00 Padrão = 0.70
+MuscleStrainFactor=0.7
+
+# Functions as a multiplier when applying discomfort from worn items. Mínimo = 0.00 Máximo = 10.00 Padrão = 0.80
+DiscomfortFactor=0.8
+
+# If greater than zero damage can be taken from serious wound infections. Mínimo = 0.00 Máximo = 10.00 Padrão = 1.00
+WoundInfectionFactor=1.0
+
+# If true clothing with randomized tints will not be so dark to be virtually black.
+NoBlackClothes=true
+
+# Disables the failure chances when climbing sheet ropes or over walls.
+EasyClimbing=false
+
+# The maximum hours of fuel that can be placed in a campfire, wood stove etc. Mínimo = 1 Máximo = 168 Padrão = 8
+MaximumFireFuelHours=8
+
+# Replaces Chance-To-Hit mechanics with Chance-To-Damage calculations.  This mode prioritizes player aiming. Padrão=Zombies only
+    -- 1 = Disabled
+    -- 2 = Zombies only
+    -- 3 = All types of target
+FirearmUseDamageChance=2
+
+# A multiplier for the distance at which zombies can hear gunshots. Mínimo = 0.20 Máximo = 2.00 Padrão = 1.00
+FirearmNoiseMultiplier=1.0
+
+# Multiplier for firearm jamming chance. 0 disables jamming. Mínimo = 0.00 Máximo = 10.00 Padrão = 1.00
+FirearmJamMultiplier=1.0
+
+# Multiplier for Moodle effects on hit chance. 0 disables Moodle penalty. Mínimo = 0.00 Máximo = 10.00 Padrão = 1.00
+FirearmMoodleMultiplier=1.0
+
+# Multiplier for the effects of weather (wind, rain and fog) on hit chance. 0 disables weather effect. Mínimo = 0.00 Máximo = 10.00 Padrão = 1.00
+FirearmWeatherMultiplier=1.0
+
+# Enable to have headgear like welding masks affect hit chance
+FirearmHeadGearEffect=true
+
+# Chance to turn a dirt floor into a clay floor. Applies to lakes. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.05
+ClayLakeChance=0.05
+
+# Chance to turn a dirt floor into a clay floor. Applies to rivers. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.05
+ClayRiverChance=0.05
+
+# Mínimo = 1 Máximo = 100 Padrão = 20
+GeneratorTileRange=20
+
+# How many levels both above and below a generator it can provide with electricity. Mínimo = 1 Máximo = 15 Padrão = 3
+GeneratorVerticalPowerRange=3
+
+# How frequently basements spawn at random locations. Padrão=Sometimes
+    -- 1 = Never
+    -- 2 = Extremely Rare
+    -- 3 = Rare
+    -- 4 = Sometimes
+    -- 5 = Often
+    -- 6 = Very Often
+    -- 7 = Always
+Basement.SpawnFrequency=4
+
+# If enabled, a mini-map window will be available.
+Map.AllowMiniMap=false
+
+# If enabled, the world map can be accessed.
+Map.AllowWorldMap=true
+
+# If enabled, the world map will be completely filled in on starting the game.
+Map.MapAllKnown=false
+
+# If enabled, maps can't be read unless there's a source of light available.
+Map.MapNeedsLight=true
+
+# Controla a movimentação do zumbi. Padrão=Aleatório
+    -- 1 = Corredores (Sprinters)
+    -- 2 = Normal
+    -- 3 = Lento
+    -- 4 = Aleatório
+ZombieLore.Speed=4
+
+# If Random Speed is enabled, this controls what percentage of zombies are Sprinters. Check the "Advanced" box below to use a custom percentage. Mínimo = 0 Máximo = 100 Padrão = 0
+ZombieLore.SprinterPercentage=0
+
+# Controla o dano de cada ataque causado pelos zumbis. Padrão=Normal
+    -- 1 = Super-humano
+    -- 2 = Normal
+    -- 3 = Fraco
+    -- 4 = Aleatório
+ZombieLore.Strength=2
+
+# Controla a dificuldade de matar zumbis. Padrão=Aleatório
+    -- 1 = Resistente
+    -- 2 = Normal
+    -- 3 = Frágil
+    -- 4 = Aleatório
+ZombieLore.Toughness=4
+
+# Controla como o vírus é espalhado. Padrão=Sangue + Saliva
+    -- 1 = Sangue + Saliva
+    -- 2 = Apenas Saliva
+    -- 3 = Todos estão Infectados
+    -- 4 = Nenhum
+ZombieLore.Transmission=1
+
+# Controla o tempo de início do desenvolvimento da zumbificação. Padrão=2-3 Dias
+    -- 1 = Instantâneo
+    -- 2 = 0-30 Segundos
+    -- 3 = 0-1 Minutos
+    -- 4 = 0-12 Horas
+    -- 5 = 2-3 Dias
+    -- 6 = 1-2 Semanas
+    -- 7 = Nunca
+ZombieLore.Mortality=5
+
+# Controla quando os corpos zumbificados renascerão como zumbis. Padrão=0-1 Minutos
+    -- 1 = Instantâneo
+    -- 2 = 0-30 Segundos
+    -- 3 = 0-1 Minutos
+    -- 4 = 0-12 Horas
+    -- 5 = 2-3 Dias
+    -- 6 = 1-2 Semanas
+ZombieLore.Reanimate=3
+
+# Controla a inteligência do zumbi. Padrão=Básico
+    -- 1 = Avançado (Usa Portas)
+    -- 2 = Normal
+    -- 3 = Básico
+    -- 4 = Aleatório
+ZombieLore.Cognition=3
+
+# Mínimo = 0 Máximo = 100 Padrão = 0
+ZombieLore.DoorOpeningPercentage=0
+
+# Controla se os zumbis podem se rastejar por debaixo de veículos. Padrão=Frequentemente
+    -- 1 = Apenas Rastejantes
+    -- 2 = Extremamente Raro
+    -- 3 = Raro
+    -- 4 = Algumas Vezes
+    -- 5 = Frequentemente
+    -- 6 = Muito Frequentemente
+    -- 7 = Sempre
+ZombieLore.CrawlUnderVehicle=5
+
+# Controla o tempo em que os zumbis se lembrarão de jogadores após vê-los ou ouvi-los. Padrão=Normal
+    -- 1 = Longo
+    -- 2 = Normal
+    -- 3 = Curto
+    -- 4 = Nenhum
+    -- 5 = Random
+    -- 6 = Random between Normal and None
+ZombieLore.Memory=2
+
+# Controla a distância da visão do zumbi. Padrão=Random between Normal and Poor
+    -- 1 = Olhos de Águia
+    -- 2 = Normal
+    -- 3 = Ruim
+    -- 4 = Random
+    -- 5 = Random between Normal and Poor
+ZombieLore.Sight=5
+
+# Controla a distância da audição do zumbi. Padrão=Random between Normal and Poor
+    -- 1 = Alta
+    -- 2 = Normal
+    -- 3 = Baixa
+    -- 4 = Aleatória
+    -- 5 = Random between Normal and Poor
+ZombieLore.Hearing=5
+
+# Activates the new advanced stealth mechanics, which allows you to hide from zombies behind cars, takes traits and weather into account, and much more.
+ZombieLore.SpottedLogic=true
+
+# Zumbis que não viram ou escutaram jogadores poderão atacar portas e construções enquanto vagam.
+ZombieLore.ThumpNoChasing=false
+
+# Define se zumbis poderão ou não destruir construções e cercas feitas pelo jogador.
+ZombieLore.ThumpOnConstruction=true
+
+# Define se os zumbis serão mais ativos durante o dia, ou à noite.  Zumbis ativos usarão a velocidade definida na configuração "Velocidade". Zumbis inativos serão mais lentos e não tendem a perseguir o jogador. Padrão=Ambos
+    -- 1 = Ambos
+    -- 2 = Noite
+    -- 3 = Dia
+ZombieLore.ActiveOnly=1
+
+# Permite que zumbis ativem alarmes de casas quando entrarem através de janelas e portas.
+ZombieLore.TriggerHouseAlarm=true
+
+# Se ativo, quando múltiplos zumbis estiverem atacando, estes poderão derrubar você no chão para te devorar. Depende da força do zumbi.
+ZombieLore.ZombiesDragDown=true
+
+# If crawler zombies beside a player contribute to the chance of being dragged down and killed by a group of zombies.
+ZombieLore.ZombiesCrawlersDragDown=false
+
+# Se habilitado, zumbis poderão se jogar através da cerca, quando muito perto de você.
+ZombieLore.ZombiesFenceLunge=true
+
+# Serves as a multiplier when determining the effectiveness of armor worn by zombies. Mínimo = 0.00 Máximo = 100.00 Padrão = 2.00
+ZombieLore.ZombiesArmorFactor=2.0
+
+# The maximum defense percentage that any worn protective garments can provide to a zombie. Mínimo = 0 Máximo = 100 Padrão = 85
+ZombieLore.ZombiesMaxDefense=85
+
+# Percentage chance of having a random attached weapon. Mínimo = 0 Máximo = 100 Padrão = 6
+ZombieLore.ChanceOfAttachedWeapon=6
+
+# How much damage zombies take when falling from height. Mínimo = 0.00 Máximo = 100.00 Padrão = 1.00
+ZombieLore.ZombiesFallDamage=1.0
+
+# Whether some dead-looking zombies will reanimate and attack the player. Padrão=Parcial (Apenas zumbis encontrados naturalmente no ambiente)
+    -- 1 = Parcial (Apenas zumbis encontrados naturalmente no ambiente)
+    -- 2 = Total (Inclusive aqueles mortos pelo jogador)
+    -- 3 = Nenhum
+ZombieLore.DisableFakeDead=1
+
+# Zombies will not spawn where players spawn. Padrão=Inside the building and around it
+    -- 1 = Inside the building and around it
+    -- 2 = Inside the building
+    -- 3 = Inside the room
+    -- 4 = Zombies can spawn anywhere
+ZombieLore.PlayerSpawnZombieRemoval=1
+
+# How many zombies it takes to damage a tall fence. Mínimo = -1 Máximo = 100 Padrão = 25
+ZombieLore.FenceThumpersRequired=25
+
+# How quickly zombies damage tall fences. Mínimo = 0.01 Máximo = 100.00 Padrão = 1.00
+ZombieLore.FenceDamageMultiplier=1.0
+
+# Definido pela opção de população "Quantidade de Zumbis". 4.0 = Insano, Muito Alto = 3.0, 2.0 = Alto, 1.0 = Normal, 0.35 = Baixo, 0.0 = Nenhum. Mínimo = 0.00 Máximo = 4.00 Padrão = 0.65
+ZombieConfig.PopulationMultiplier=0.65
+
+# Ajusta a população do início do jogo. Mínimo = 0.00 Máximo = 4.00 Padrão = 1.00
+ZombieConfig.PopulationStartMultiplier=1.0
+
+# Ajusta a população no dia de pico. Mínimo = 0.00 Máximo = 4.00 Padrão = 1.50
+ZombieConfig.PopulationPeakMultiplier=1.5
+
+# Dia em que a população alcançará seu pico. Mínimo = 1 Máximo = 365 Padrão = 28
+ZombieConfig.PopulationPeakDay=28
+
+# Horas necessárias para passar por uma área antes que os zumbis reaparaceçam nessa região. Se for 0, não haverá respawn. Mínimo = 0.00 Máximo = 8760.00 Padrão = 0.00
+ZombieConfig.RespawnHours=0.0
+
+# Horas em que uma área precisa deixar de ser visitada antes que os zumbis possam reaparacer nela. Mínimo = 0.00 Máximo = 8760.00 Padrão = 0.00
+ZombieConfig.RespawnUnseenHours=0.0
+
+# Fração de população desejada de uma região que reaparecerá de acordo com a configuração "Horas de Respawn". Mínimo = 0.00 Máximo = 1.00 Padrão = 0.00
+ZombieConfig.RespawnMultiplier=0.0
+
+# Horas necessárias para passar por uma área antes que os zumbis migrem para partes vazias de uma região. Se 0, a migração não acontecerá. Mínimo = 0.00 Máximo = 8760.00 Padrão = 12.00
+ZombieConfig.RedistributeHours=12.0
+
+# Distância em que um zumbi tentará percorrer até o local que escutou um som. Mínimo = 10 Máximo = 1000 Padrão = 100
+ZombieConfig.FollowSoundDistance=100
+
+# Tamanho máximo das hordas que serão formadas quando os zumbis estiverem ociosos. Se for 0, significa que zumbis não formam hordas.\Hordas não se formam dentro de construções ou áreas de florestas. Mínimo = 0 Máximo = 1000 Padrão = 20
+ZombieConfig.RallyGroupSize=20
+
+# The amount, as a percentage, that zombie groups can vary in size from the default (both larger and smaller).   For example, at 50%% variance with a default group size of 20, groups will vary in size from 10-30. Mínimo = 0 Máximo = 100 Padrão = 50
+ZombieConfig.RallyGroupSizeVariance=50
+
+# Distância máxima que os zumbis percorrerão para formar hordas quando ociosos. Mínimo = 5 Máximo = 50 Padrão = 20
+ZombieConfig.RallyTravelDistance=20
+
+# Distância entre as hordas que serão formadas. Mínimo = 5 Máximo = 25 Padrão = 15
+ZombieConfig.RallyGroupSeparation=15
+
+# O quão próximo os membros de uma horda estarão de seu líder. Mínimo = 1 Máximo = 10 Padrão = 3
+ZombieConfig.RallyGroupRadius=3
+
+# Mínimo = 10 Máximo = 500 Padrão = 300
+ZombieConfig.ZombiesCountBeforeDelete=300
+
+# The rate at which all skills level up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Global=1.0
+
+# When enabled, all skills will use the Global Multiplier.
+MultiplierConfig.GlobalToggle=true
+
+# Rate at which Fitness skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Fitness=1.0
+
+# Rate at which Strength skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Strength=1.0
+
+# Rate at which Sprinting skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Sprinting=1.0
+
+# Rate at which Lightfooted skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Lightfoot=1.0
+
+# Rate at which Nimble skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Nimble=1.0
+
+# Rate at which Sneaking skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Sneak=1.0
+
+# Rate at which Axe skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Axe=1.0
+
+# Rate at which Long Blunt skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Blunt=1.0
+
+# Rate at which Short Blunt skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.SmallBlunt=1.0
+
+# Rate at which Long Blade skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.LongBlade=1.0
+
+# Rate at which Short Blade skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.SmallBlade=1.0
+
+# Rate at which Spear skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Spear=1.0
+
+# Rate at which Maintenance skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Maintenance=1.0
+
+# Rate at which Carpentry skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Woodwork=1.0
+
+# Rate at which Cooking skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Cooking=1.0
+
+# Rate at which Agriculture skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Farming=1.0
+
+# Rate at which First Aid skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Doctor=1.0
+
+# Rate at which Electrical skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Electricity=1.0
+
+# Rate at which Welding skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.MetalWelding=1.0
+
+# Rate at which Mechanics skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Mechanics=1.0
+
+# Rate at which Tailoring skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Tailoring=1.0
+
+# Rate at which Aiming skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Aiming=1.0
+
+# Rate at which Reloading skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Reloading=1.0
+
+# Rate at which Fishing skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Fishing=1.0
+
+# Rate at which Trapping skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Trapping=1.0
+
+# Rate at which Foraging skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.PlantScavenging=1.0
+
+# Rate at which Knapping skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.FlintKnapping=1.0
+
+# Rate at which Masonry skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Masonry=1.0
+
+# Rate at which Pottery skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Pottery=1.0
+
+# Rate at which Carving skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Carving=1.0
+
+# Rate at which Animal Care skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Husbandry=1.0
+
+# Rate at which Tracking skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Tracking=1.0
+
+# Rate at which Blacksmithing skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Blacksmith=1.0
+
+# Rate at which Butchering skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Butchering=1.0
+
+# Rate at which Glassmaking skill levels up. Mínimo = 0.00 Máximo = 1000.00 Padrão = 1.00
+MultiplierConfig.Glassmaking=1.0
+
+# Lista de nomes de scripts separados por vírgulas (por exemplo, Base.Van,Base.StepVan,Base.VanSpiffo).
+RVAddon.CustomNormalVehicles=
+
+# Lista de ônibus separados por vírgulas.
+RVAddon.CustomBusVehicles=
+
+# Lista de veículos pequenos separada por vírgulas.
+RVAddon.CustomSmallVehicles=
+
+# Lista separada por vírgulas de caravanas/reboques 3x2.
+RVAddon.Custom3x2Caravan=
+
+# Lista separada por vírgulas de caravanas/reboques 3x6.
+RVAddon.Custom3x6Caravan=
+
+# Lista separada por vírgulas de reboques 3x7 vazios.
+RVAddon.Custom3x7Empty=
+
+# Lista de nomes de script de veículos colossais 4x12 separados por vírgula.
+RVAddon.Custom4x12colossal=
+
+# Casings will stay in the floor after landing. Turn this off to make casings only visible while active.
+HB.PermanentCasings=true
+
+# Adjust the buffer for multiplayer tick updates. Higher values may improve performance but decreases bullet visual travel. Mínimo = 0 Máximo = 5 Padrão = 0
+HB.MultiplayerTick=0
+
+# Enable custom icons for casings and bullets.
+HB.CustomIcons=true
+
+DAMN.AllowPowerChadSpawns=false
+
+DAMN.AllowPro440Spawns=false
+
+DAMN.AllowWreckyMcChevySpawns=false
+
+DAMN.AllowManlyMANSpawns=false
+
+DAMN.AllowGreatScottSpawns=false
+
+DAMN.AllowMrBusSpawns=false
+
+DAMN.AllowChonkerSpawns=false
+
+DAMN.AllowCashcowSpawns=false
+
+DAMN.AllowMcBoxySpawns=false
+
+CF8KSweeper.AllowTiles=true
+
+# You can list exact sprite names or the start of tilepacks. Separate them with ;
+CF8KSweeper.SpriteWhitelist=brokenglass_1_;trash_01_;d_trash_;street_decoration_01_26;street_decoration_01_27;damaged_objects_01_26;damaged_objects_01_27;damaged_objects_01_18;damaged_objects_01_19;damaged_objects_01_20;damaged_objects_01_21
+
+CF8KSweeper.AllowBlood=true
+
+CF8KSweeper.AllowGrime=true
+
+CF8KSweeper.AllowAshes=true
+
+CF8KSweeper.AllowItems=true
+
+CF8KSweeper.AllowCorpses=true
+
+# WARNING: items and corpses will be gone forever. This has enormous griefing potential so it is disabled by default.
+CF8KSweeper.AllowUserAutoDelete=false
+
+DAMN.AllowBushmasterSpawns=false
+
+FRUsedCars.LowConPartsFall=true
+
+FRUsedCars.PartFallsWithParent=true
+
+# How much liters of fuel the pump will provide per ingame minute Mínimo = 1 Máximo = 100 Padrão = 10
+AutomaticRefueling.LitersPerMinute=10
+
+# The maximum distance a vehicle can move away from the pump, before it cuts off Mínimo = 1 Máximo = 50 Padrão = 5
+AutomaticRefueling.MaxDistance=5
+
+# Whether to remove the original pump-refuel and tsarslib option where you have to wait by the car
+AutomaticRefueling.RemoveOriginalOptions=true
+
+# Whether a pump can be damaged by driving off without having stopped the refuel process
+AutomaticRefueling.CanPumpBeDamaged=true
+
+# Whether a damaged pump can be repaired. Only relevant if "Pumps can be damaged" is enabled
+AutomaticRefueling.CanPumpBeRepaired=true
+
+# How many seconds in real-time it takes to repair a damaged pump. Only relevant if "Pumps can be damaged" is enabled Mínimo = 1 Máximo = 60 Padrão = 5
+AutomaticRefueling.PumpRepairDuration=5
+
+# The tile-radius in which the fuel pump sound will attract zombies (0 disables the sound) Mínimo = 0 Máximo = 200 Padrão = 20
+AutomaticRefueling.PumpSoundRadius=20
+
+# Peças com chance de sucesso abaixo deste valor serão ignoradas durante o treinamento. <LINE> Em '-1' esta configuração não é aplicada; qualquer valor acima de '-1' é aplicado em todo o servidor. <LINE>  <LINE> 0%% -> Todas as peças serão trabalhadas. Peças podem quebrar em níveis baixos de habilidade. <LINE> 30%% -> Configuração padrão para um bom equilíbrio. <LINE> 100%% -> Apenas peças com sucesso garantido serão trabalhadas. Totalmente seguro em todos os niveis de habilidade. Mínimo = -1 Máximo = 100 Padrão = -1
+BAM_Server_MinSuccessChance=-1
+
+coldwinters.EnableBlizzards=true
+
+coldwinters.GeneratorFailures=true
+
+# Mínimo = 0 Máximo = 100 Padrão = 5
+MoreImmersiveVehicles.ParkOpenedDoorChance=5
+
+# Mínimo = 0 Máximo = 100 Padrão = 10
+MoreImmersiveVehicles.ParkOpenedTrunkDoorChance=10
+
+# Mínimo = 0 Máximo = 100 Padrão = 5
+MoreImmersiveVehicles.ParkOpenedWindowChance=5
+
+# Mínimo = 0 Máximo = 100 Padrão = 35
+MoreImmersiveVehicles.RoadOpenedDoorChance=35
+
+# Mínimo = 0 Máximo = 100 Padrão = 45
+MoreImmersiveVehicles.RoadOpenedTrunkDoorChance=45
+
+# Mínimo = 0 Máximo = 100 Padrão = 20
+MoreImmersiveVehicles.RoadOpenedWindowChance=20
+
+# Percentage of price inflation that recovers every day.
+# 0.1 = 10%% Decay.
+# 0.5 = 50%% Decay (Fast Recovery).
+# 0.0 = Inflation never decays. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.01
+DynamicTrading.InflationDecay=0.01
+
+# Adjusts how expensive items are when buying from traders. Higher = More expensive. Mínimo = 0.10 Máximo = 10.00 Padrão = 1.00
+DynamicTrading.PriceBuyMult=1.0
+
+# Adjusts how much traders pay you for items. Lower = Less profit. Mínimo = 0.00 Máximo = 5.00 Padrão = 0.50
+DynamicTrading.PriceSellMult=0.5
+
+# Adjusts the amount of items traders have in stock. Mínimo = 0.10 Máximo = 5.00 Padrão = 1.00
+DynamicTrading.StockMult=1.0
+
+# The maximum number of recent network logs to keep in history. Mínimo = 5 Máximo = 50 Padrão = 12
+DynamicTrading.MaxLogs=12
+
+# Mínimo = 10 Máximo = 100 Padrão = 30
+DynamicTrading.MaxGameplayLogs=30
+
+# If enabled, the radio scanner will be capable of acquiring trader signals at night (10PM to 5AM) instead of just static.
+DynamicTrading.DisableNightScanGate=false
+
+# The percentage chance (0-100) that a zombie will spawn with a Makeshift Walkie Talkie on death. Mínimo = 0.00 Máximo = 100.00 Padrão = 2.00
+DynamicTrading.WalkieDropChance=2.0
+
+# Probability of an event starting when the frequency check occurs. Mínimo = 1 Máximo = 100 Padrão = 80
+DynamicTrading.EventChance=80
+
+# If enabled, events like Harvest (Autumn) and Deep Freeze (Winter) can occur.
+DynamicTrading.AllowSeasonalEvents=true
+
+# If enabled, long-term world condition events can activate based on their conditions.
+DynamicTrading.AllowMetaEvents=true
+
+# If enabled, negative events like Famine, War, and Inflation can occur.
+DynamicTrading.AllowHardcoreEvents=true
+
+# Mínimo = 1 Máximo = 168 Padrão = 24
+DynamicTrading.V2_FlashEventMinDuration=24
+
+# Mínimo = 1 Máximo = 336 Padrão = 72
+DynamicTrading.V2_FlashEventMaxDuration=72
+
+# Minimum number of faction flash-event slots reserved per faction. Full multi-event logic is applied in the event-system runtime. Mínimo = 0 Máximo = 10 Padrão = 1
+DynamicTrading.FactionFlashMinActive=1
+
+# Maximum number of concurrent faction flash-event slots per faction. Mínimo = 0 Máximo = 10 Padrão = 1
+DynamicTrading.FactionFlashMaxActive=1
+
+# The maximum percentage of a faction's population allowed to be on a trading mission (Away or Trading status) at once. Mínimo = 0 Máximo = 100 Padrão = 40
+DynamicTrading.NPCTradePopPercent=40
+
+# The percentage of a faction's roster that is allowed to participate in the automatic trading rotation at all. Player factions still require workers to be manually trade-approved first. Mínimo = 0 Máximo = 100 Padrão = 100
+DynamicTrading.NPCTradeEligiblePercent=100
+
+# How many hours of travel time (Away state) the NPC takes to reach or return from a trading location. Mínimo = 0.10 Máximo = 24.00 Padrão = 1.00
+DynamicTrading.NPCTradingWalkHours=1.0
+
+# How many hours the NPC stays at the trading location (Trading state). Mínimo = 0.50 Máximo = 72.00 Padrão = 24.00
+DynamicTrading.NPCTradingStayHours=24.0
+
+# The minimum number of travel hours remaining before an NPC's departure is broadcasted on the network. Mínimo = 1.00 Máximo = 48.00 Padrão = 6.00
+DynamicTrading.NPCDepartureVisibleHours=6.0
+
+# The percentage of the total Colony Wealth that an individual trader will carry on a trading mission as their temporary budget. Mínimo = 0.50 Máximo = 100.00 Padrão = 10.00
+DynamicTrading.TraderBudgetPercent=10.0
+
+# Mínimo = 0.10 Máximo = 10.00 Padrão = 1.00
+DynamicTrading.FactionConsumptionMult=1.0
+
+# Mínimo = 0.10 Máximo = 10.00 Padrão = 1.00
+DynamicTrading.BuildingMaterialMult=1.0
+
+# Mínimo = 0.10 Máximo = 10.00 Padrão = 1.00
+DynamicTrading.ProductionMult=1.0
+
+# Mínimo = 0.10 Máximo = 50.00 Padrão = 1.00
+DynamicTrading.ZombieThreatMult=1.0
+
+# Increases or decreases the likelihood of rare items appearing. Positive values make rare loot more common. Mínimo = -50 Máximo = 100 Padrão = 0
+DynamicTrading.RarityBonus=0
+
+# How many days must pass before a trader refreshes their inventory. Mínimo = 1 Máximo = 30 Padrão = 1
+DynamicTrading.RestockInterval=1
+
+# The base probability of finding a signal when scanning with a standard Walkie Talkie. Mínimo = 1 Máximo = 100 Padrão = 30
+DynamicTrading.ScanBaseChance=30
+
+# Real-time minutes a player must wait between scanning attempts. Mínimo = 0 Máximo = 1440 Padrão = 30
+DynamicTrading.ScanCooldown=30
+
+# Multiplier applied to scan chance when using a stationary HAM Radio (vs Handheld). Mínimo = 1.00 Máximo = 5.00 Padrão = 1.50
+DynamicTrading.HamRadioBonus=1.5
+
+# Reduces scan chance based on how many traders have already been found today. Higher = Harder to find the last few traders. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.50
+DynamicTrading.ScanPenaltyPerTrader=0.5
+
+# How strongly seasons affect prices (e.g. Winter making food expensive). Mínimo = 0.00 Máximo = 5.00 Padrão = 1.00
+DynamicTrading.SeasonImpact=1.0
+
+# How fast prices rise when players buy out a specific category (Supply & Demand). Mínimo = 0.00 Máximo = 1.00 Padrão = 0.05
+DynamicTrading.CategoryInflation=0.05
+
+# Minimum in-game hours a trader stays connected before leaving. Mínimo = 1 Máximo = 32 Padrão = 6
+DynamicTrading.TraderStayHoursMin=6
+
+# Maximum in-game hours a trader stays connected before leaving. Mínimo = 1 Máximo = 336 Padrão = 24
+DynamicTrading.TraderStayHoursMax=24
+
+# ENABLED: All traders are shared. Everyone sees all discovered traders instantly (Classic Mode). DISABLED: Players must individually discover traders via radio scanning. Better radios = more discoveries before traders leave.
+DynamicTrading.PublicNetwork=false
+
+# The chance (1 in X) that selling an item causes its global market value to decrease. Mínimo = 1 Máximo = 100 Padrão = 5
+DynamicTrading.SellDeflationChance=5
+
+# Allows right-clicking inventory items currently attached to gas mask hotbar slots to open a live offset and rotation adjustment window.
+GasMaskAttach.EnablePositionAdjustDebug=true
+
+HereGoesTheSun.EnableGodRays=true
+
+HereGoesTheSun.EnableStormMood=true
+
+# Padrão=Recomendado (85%%)
+    -- 1 = Suave (60%%)
+    -- 2 = Recomendado (85%%)
+    -- 3 = Noite dos Mortos-Vivos (Preto e Branco)
+HereGoesTheSun.StormMoodPreset=2
+
+# Enabling this option will reset the saved values in moddata for WaterShutModifier and ElecShutModifier. ONLY ENABLE THIS IF YOU HAVE CHANGED THE DAY WHEN THE SHUTDOWNS WILL OCCUR IN SANDBOX OPTIONS > WORLD. IT WILL AUTOMATICALLY DISABLE AFTERWARDS.
+ImmersiveBlackouts.DaysReset=false
+
+# Se ativado, as luzes vão piscar antes de uma queda de energia. Desative para reduzir desconforto em jogadores com fotossensibilidade ou sensibilidade a crises epilépticas.
+ImmersiveBlackouts.LightsFlickering=true
+
+# If enabled, all lights within the visible radius around the player, not just in players' houses, will flicker before a blackout, excluding street lamp posts. Requires 'Lights Flickering' to be enabled. For translators: do not translate this option for now.
+ImmersiveBlackouts.FlickerAroundPlayers=false
+
+# Chance (em porcentagem) da água ser cortada. Essa chance é verificada a cada 10 minutos. Mínimo = 0 Máximo = 100 Padrão = 1
+ImmersiveBlackouts.WaterPercentOFF=1
+
+# Chance (em porcentagem) da água voltar. Essa chance é verificada a cada 10 minutos. Mínimo = 0 Máximo = 100 Padrão = 5
+ImmersiveBlackouts.WaterPercentON=5
+
+# Cooldown (in hours) between possible water shutoffs or restorations. Mínimo = 0 Máximo = 168 Padrão = 0
+ImmersiveBlackouts.WaterCooldown=0
+
+# Chance (em porcentagem) da energia ser cortada. Essa chance é verificada a cada 10 minutos. Mínimo = 0 Máximo = 100 Padrão = 1
+ImmersiveBlackouts.ElectricityPercentOFF=1
+
+# Chance (em porcentagem) da energia voltar. Essa chance é verificada a cada 10 minutos. Mínimo = 0 Máximo = 100 Padrão = 5
+ImmersiveBlackouts.ElectricityPercentON=5
+
+# Cooldown (in hours) between possible electricity shutoffs or restorations. Mínimo = 0 Máximo = 168 Padrão = 0
+ImmersiveBlackouts.ElectricityCooldown=0
+
+# Número de dias antes do corte principal em que as quedas aleatórias começam a acontecer. Mínimo = 1 Máximo = 2147483647 Padrão = 7
+ImmersiveBlackouts.StartDay=7
+
+# Se ativado, o mod funciona mesmo que as opções de corte de água e energia estejam desativadas, ignorando também o ajuste \
+ImmersiveBlackouts.IgnoreStartDay=false
+
+# Chance (in percent) that the water supply will be restored at midnight. This chance is checked every day at 00:00. Doesn't work if 'Always Enable Blackouts' is enabled. Mínimo = 0 Máximo = 100 Padrão = 1
+ImmersiveBlackouts.RandomWaterChance=1
+
+# Number of hours the water supply will stay active after being restored (e.g., until 5 AM, 12 PM, etc.). Mínimo = 1 Máximo = 23 Padrão = 5
+ImmersiveBlackouts.RandomWaterUntil=5
+
+# Chance (in percent) that the electricity will be restored at midnight. This chance is checked every day at 00:00. Doesn't work if 'Always Enable Blackouts' is enabled. Mínimo = 0 Máximo = 100 Padrão = 1
+ImmersiveBlackouts.RandomPowerChance=1
+
+# Number of hours the electricity will stay active after being restored (e.g., until 5 AM, 12 PM, etc). Mínimo = 1 Máximo = 23 Padrão = 5
+ImmersiveBlackouts.RandomPowerUntil=5
+
+# Admins ou jogadores segurando um Alterador de Aparência ignoram esta restrição Padrão=Desativado
+    -- 1 = Rosto e detalhes
+    -- 2 = Somente rosto
+    -- 3 = Somente detalhes
+    -- 4 = Desativado
+SPNCharCustom.AllowCustomisationChange=4
+
+# Categorias de personalização ocultas para jogadores normais. Separadas por vírgula, ex.: joke,halloween,special
+SPNCharCustom.AdminLockedCustomisation=
+
+# Defina como 0 para desativar o crescimento Mínimo = 0 Máximo = 20 Padrão = 10
+SPNCharCustom.BodyHairGrowth=10
+
+# Defina como 0 para desativar o crescimento Mínimo = 0 Máximo = 20 Padrão = 6
+SPNCharCustom.StubbleHeadGrowth=6
+
+# Defina como 0 para desativar o crescimento Mínimo = 0 Máximo = 20 Padrão = 3
+SPNCharCustom.StubbleBeardGrowth=3
+
+# Os pelos corporais e a barba rala crescem no jogo Padrão=Ativado para todos
+    -- 1 = Ativado para todos
+    -- 2 = Desativado para todos
+    -- 3 = Escolha do jogador
+SPNCharCustom.BodyHairGrowthEnabled=1
+
+# Mostra músculos visíveis no personagem dependendo do nível de Força Padrão=Ativado para todos
+    -- 1 = Ativado para todos
+    -- 2 = Desativado para todos
+    -- 3 = Escolha do jogador
+SPNCharCustom.MuscleVisuals=1
+
+# Jogadores com a personalização Olho Perdido recebem penalidade de visão. Defina como 1.0 para desativar. Mínimo = 0.10 Máximo = 1.00 Padrão = 0.50
+SPNCharCustom.MissingEyeVisionModifier=0.5
+
+# No jogo base, lavar-se também remove a maquiagem
+SPNCharCustom.WashMakeup=true
+
+# Mínimo de HORAS NO JOGO antes que eventos possam acontecer Mínimo = 1 Máximo = 720 Padrão = 48
+ReactiveSE.MinEventCooldown=48
+
+# Máximo de HORAS NO JOGO até um evento ser garantido Mínimo = 2 Máximo = 720 Padrão = 240
+ReactiveSE.MaxEventCooldown=240
+
+# Probabilidade de um evento a cada verificação de 10 MINUTOS após o tempo mínimo Mínimo = 1 Máximo = 20 Padrão = 4
+ReactiveSE.EventChance=4
+
+# Se ativado, a probabilidade fica fixa. Se desativado, a probabilidade aumenta até o tempo máximo (legado)
+ReactiveSE.FlatProbability=true
+
+# Distância mínima (em tiles) do jogador onde eventos sonoros podem surgir Mínimo = 120 Máximo = 1000 Padrão = 200
+ReactiveSE.MinSoundRange=200
+
+# Distância máxima (em tiles) do jogador onde eventos sonoros podem surgir Mínimo = 120 Máximo = 1000 Padrão = 600
+ReactiveSE.MaxSoundRange=600
+
+# Se um som acontecer dentro dessa distância, o jogador pode entrar em pânico ou acordar. Fora desse alcance, o som só será ouvido Mínimo = 120 Máximo = 1000 Padrão = 300
+ReactiveSE.ReactionThresholdRange=300
+
+# Probabilidade de um evento surgir perto Mínimo = 0 Máximo = 100 Padrão = 20
+ReactiveSE.CloseDistanceChance=20
+
+# Probabilidade de um evento surgir a média distância Mínimo = 0 Máximo = 100 Padrão = 40
+ReactiveSE.MediumDistanceChance=40
+
+# Probabilidade de um evento surgir longe Mínimo = 0 Máximo = 100 Padrão = 40
+ReactiveSE.FarDistanceChance=40
+
+# Permite que zumbis reajam aos eventos sonoros
+ReactiveSE.EnableZombieHearing=true
+
+# [DEV] Ativa logs de depuração e ajudas visuais
+ReactiveSE.EnableDebugMode=false
+
+# Sons de animais ao longe
+ReactiveSEEvents.EnableAnimalEvents=true
+
+# Tiroteios entre sobreviventes
+ReactiveSEEvents.EnableGunfightEvents=true
+
+# Disparos isolados ouvidos ao longe
+ReactiveSEEvents.EnableGunshotEvents=true
+
+# Gritos distantes de sobreviventes
+ReactiveSEEvents.EnableScreamEvents=true
+
+# Veículos batendo ou colidindo
+ReactiveSEEvents.EnableVehicleCrashEvents=true
+
+# Sons do clima, como trovoadas e relâmpagos
+ReactiveSEEvents.EnableWeatherEvents=true
+
+# Barulhos de zumbis ao longe
+ReactiveSEEvents.EnableZombieEvents=true
+
+# Ajusta as chances de eventos conforme o comportamento agressivo ou passivo do jogador
+ReactiveSEBehavior.EnablePlayerStyle=true
+
+# Abates por dia necessários para considerar o jogador agressivo Mínimo = 10 Máximo = 200 Padrão = 40
+ReactiveSEBehavior.AggressiveStyleKills=40
+
+# Dias sem matar zumbis necessários para considerar o jogador passivo Mínimo = 1 Máximo = 7 Padrão = 2
+ReactiveSEBehavior.PassiveStyleDays=2
+
+# O jogador pode entrar em pânico quando um evento sonoro acontecer dentro do alcance de reação
+ReactiveSEBehavior.EnablePlayerReactionPanic=true
+
+# Se estiver dormindo, o jogador pode acordar se um evento sonoro acontecer perto
+ReactiveSEBehavior.EnablePlayerReactionWakeUp=true
+
+# Ativa cenas físicas geradas a partir de eventos sonoros
+ReactiveSEScenes.EnableEventScenes=true
+
+# Chance de um evento sonoro gerar uma cena Mínimo = 0 Máximo = 100 Padrão = 100
+ReactiveSEScenes.EventSceneChance=100
+
+# Horas até cenas geradas serem removidas automaticamente (0 = desativado) Mínimo = 0 Máximo = 168 Padrão = 72
+ReactiveSEScenes.SceneCleanupHours=72
+
+# Gera cenas com cadáveres quando sons de tiroteio acontecerem
+ReactiveSEScenes.EnableGunfightScene=true
+
+# Gera um cadáver único quando sons de disparo acontecerem
+ReactiveSEScenes.EnableGunshotScene=true
+
+# Gera um cadáver quando sons de grito acontecerem
+ReactiveSEScenes.EnableScreamScene=true
+
+# Máximo de zumbis que podem surgir nas cenas de grito (0 = desativado) Mínimo = 0 Máximo = 10 Padrão = 3
+ReactiveSEScenes.ScreamZombieCount=3
+
+# Gera veículos batidos quando sons de batida acontecerem
+ReactiveSEScenes.EnableVehicleCrashScene=true
+
+# Condição máxima dos veículos gerados nas cenas Padrão=Baixa
+    -- 1 = Muito Baixa
+    -- 2 = Baixa
+    -- 3 = Normal
+    -- 4 = Alta
+    -- 5 = Muito Alta
+ReactiveSEScenes.VehicleMaxCondition=2
+
+# Chance de um veículo gerado vir com a chave Mínimo = 0 Máximo = 100 Padrão = 25
+ReactiveSEScenes.VehicleKeyChance=25
+
+# Gera grupos de zumbis quando sons de zumbis acontecerem
+ReactiveSEScenes.EnableZombieScene=true
+
+# Número mínimo de zumbis gerados em um evento de Zumbis Mínimo = 1 Máximo = 20 Padrão = 8
+ReactiveSEScenes.ZombieSceneMin=8
+
+# Número máximo de zumbis gerados em um evento de Zumbis Mínimo = 1 Máximo = 20 Padrão = 16
+ReactiveSEScenes.ZombieSceneMax=16
+
+# Notifica o jogador quando uma cena surgir por perto
+ReactiveSEScenes.EnableSceneSpawnNotify=true
+
+# O personagem fala algo quando uma cena surgir por perto
+ReactiveSEScenes.SceneSpawnNotifyText=true
+
+# Mostra o marcador direcional quando uma cena surgir por perto
+ReactiveSEScenes.SceneSpawnNotifyMarker=true
+
+# Qualidade geral do saque encontrado nas cenas Padrão=Dinâmica
+    -- 1 = Dinâmica
+    -- 2 = Ruim
+    -- 3 = Normal
+    -- 4 = Rico
+ReactiveSELoot.LootQuality=1
+
+# Condição máxima das armas encontradas nas cenas Mínimo = 10 Máximo = 100 Padrão = 100
+ReactiveSELoot.WeaponMaxCondition=100
+
+# Chance de uma arma de longo alcance aparecer em uma cena Mínimo = 0 Máximo = 100 Padrão = 10
+ReactiveSELoot.RangedWeaponChance=10
+
+# Probabilidade mínima de uma mochila ser roubada de um cadáver. Aplicado no Final de Jogo. Mínimo = 0 Máximo = 100 Padrão = 0
+ReactiveSELoot.MinBackpackStealChance=0
+
+# Probabilidade máxima de uma mochila ser roubada de um cadáver (escala com o Tier do Mundo). Aplicado no Início de Jogo. Mínimo = 0 Máximo = 100 Padrão = 70
+ReactiveSELoot.MaxBackpackStealChance=70
+
+# Controla o quão rara a munição é nas cenas Padrão=Escassa
+    -- 1 = Nenhuma
+    -- 2 = Escassa
+    -- 3 = Normal
+    -- 4 = Abundante
+ReactiveSELoot.AmmoScarcity=2
+
+# Número mínimo de itens gerados por SubKit (Saque Dinâmico: Início de Jogo) Mínimo = 1 Máximo = 10 Padrão = 1
+ReactiveSELoot.SubKitCountMin=1
+
+# Número máximo de itens gerados por SubKit (Saque Dinâmico: Final de Jogo) Mínimo = 1 Máximo = 10 Padrão = 3
+ReactiveSELoot.SubKitCountMax=3
+
+# Número máximo de cadáveres gerados em uma cena Mínimo = 2 Máximo = 8 Padrão = 3
+ReactiveSEWorld.CorpseCount=3
+
+# Define o último dia considerado Início de Jogo. O Meio de Jogo começa Mínimo = 1 Máximo = 365 Padrão = 7
+ReactiveSEWorld.WorldTierEarlyEnd=7
+
+# Define o último dia considerado Meio de Jogo. O Jogo Tardio começa Mínimo = 2 Máximo = 365 Padrão = 30
+ReactiveSEWorld.WorldTierMidEnd=30
+
+# Define o último dia considerado Jogo Tardio. O Final de Jogo começa Mínimo = 3 Máximo = 365 Padrão = 90
+ReactiveSEWorld.WorldTierLateEnd=90
+
+# Ativa a estação de rádio Knox Relay, que transmite localizações de cenas e histórias de sobrevivência
+ReactiveSERadio.EnableRadioFeature=true
+
+# Permite que jogadores marquem coordenadas de inteligência no mapa via menu de contexto do rádio. Desative para impedir que jogadores usem este recurso
+ReactiveSERadio.EnableMapMarker=true
+
+# Permite que jogadores ganhem XP ao ouvir o programa matinal
+ReactiveSERadio.EnableMorningShowXP=true
+
+SandboxOptions.EnableRightClick=true
+
+SandboxOptions.ShowAdvanced=true
+
+simpleLockpicking.CanFailLockpick=false
+
+# Mínimo = 0 Máximo = 100 Padrão = 15
+simpleLockpicking.FailChance=15
+
+simpleLockpicking.LosePaperclipOnFail=true
+
+# Mínimo = 0.10 Máximo = 10.00 Padrão = 1.00
+simpleLockpicking.ActionSpeedMult=1.0
+
+simpleLockpicking.RequireBurglar=false
+
+# Mínimo = 0 Máximo = 100 Padrão = 0
+simpleLockpicking.BurglarBonus=0
+
+# Define se arrombar fica mais fácil após falhas consecutivas. (Bônus de 1%% até 15%%)
+STA_PryOpen.PryEnablePity=false
+
+# Chance base de sucesso antes dos modificadores. Mínimo = 0.01 Máximo = 1.00 Padrão = 0.25
+STA_PryOpen.PryChanceBase=0.25
+
+# Bônus de chance de sucesso por nível de Força. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.03
+STA_PryOpen.PryBonusSkillStrength=0.03
+
+# Bônus de chance de sucesso por nível de Carpintaria (somente para portas e janelas comuns). Mínimo = 0.00 Máximo = 1.00 Padrão = 0.03
+STA_PryOpen.PryBonusSkillCarpentry=0.03
+
+# Bônus de chance de sucesso por nível de Ferraria (somente para portas de segurança e garagens). Mínimo = 0.00 Máximo = 1.00 Padrão = 0.03
+STA_PryOpen.PryBonusSkillBlacksmith=0.03
+
+# Bônus de chance de sucesso por nível de Mecânica (somente para portas e porta-malas de veículos). Mínimo = 0.00 Máximo = 1.00 Padrão = 0.03
+STA_PryOpen.PryBonusSkillMechanics=0.03
+
+# Bônus de chance de sucesso para personagens com o traço Ladrão. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.15
+STA_PryOpen.PryBonusTraitBurglar=0.15
+
+# Redução do tempo necessário por nível de Agilidade. Mínimo = 0.00 Máximo = 5.00 Padrão = 0.20
+STA_PryOpen.PryBonusSkillNimble=0.2
+
+# Reduz o tempo necessário para o traço Ágil. Mínimo = 0.00 Máximo = 5.00 Padrão = 1.00
+STA_PryOpen.PryBonusTraitDextrous=1.0
+
+# Define se os jogadores podem arrombar portas de construções.
+STA_PryOpen.PryEnableBuilding=true
+
+# Nível mínimo de Força necessário para arrombar portas de construções. Mínimo = 0 Máximo = 10 Padrão = 3
+STA_PryOpen.PryLevelBuilding=3
+
+# Multiplicador de chance de sucesso para portas (aplicado após os bônus). Mínimo = 0.01 Máximo = 5.00 Padrão = 1.00
+STA_PryOpen.PryChanceMultiplierBuilding=1.0
+
+# Segundos necessários para tentar arrombar uma porta de construção. Mínimo = 1 Máximo = 30 Padrão = 8
+STA_PryOpen.PryTimeBuilding=8
+
+# Define se os jogadores podem arrombar janelas de construções.
+STA_PryOpen.PryEnableWindow=true
+
+# Nível mínimo de Força necessário para arrombar janelas de construções. Mínimo = 0 Máximo = 10 Padrão = 2
+STA_PryOpen.PryLevelWindow=2
+
+# Multiplicador de chance de sucesso para janelas (aplicado após os bônus). Mínimo = 0.01 Máximo = 5.00 Padrão = 1.10
+STA_PryOpen.PryChanceMultiplierWindow=1.1
+
+# Segundos necessários para tentar arrombar uma janela de construção. Mínimo = 1 Máximo = 30 Padrão = 6
+STA_PryOpen.PryTimeWindow=6
+
+# Define se os jogadores podem arrombar portas de garagem.
+STA_PryOpen.PryEnableGarage=true
+
+# Nível mínimo de Força necessário para arrombar portas de garagem. Mínimo = 0 Máximo = 10 Padrão = 6
+STA_PryOpen.PryLevelGarage=6
+
+# Multiplicador de chance de sucesso para portas de garagem (aplicado após os bônus). Mínimo = 0.01 Máximo = 5.00 Padrão = 0.85
+STA_PryOpen.PryChanceMultiplierGarage=0.85
+
+# Segundos necessários para tentar arrombar uma porta de garagem. Mínimo = 1 Máximo = 30 Padrão = 10
+STA_PryOpen.PryTimeGarage=10
+
+# Define se os jogadores podem arrombar portas de segurança.
+STA_PryOpen.PryEnableSecure=true
+
+# Nível mínimo de Força necessário para arrombar portas de segurança. Mínimo = 0 Máximo = 10 Padrão = 8
+STA_PryOpen.PryLevelSecure=8
+
+# Multiplicador de chance de sucesso para portas de segurança (aplicado após os bônus). Mínimo = 0.01 Máximo = 5.00 Padrão = 0.80
+STA_PryOpen.PryChanceMultiplierSecure=0.8
+
+# Segundos necessários para tentar arrombar uma porta de segurança. Mínimo = 1 Máximo = 30 Padrão = 14
+STA_PryOpen.PryTimeSecure=14
+
+# Define se os jogadores podem arrombar portas de veículos.
+STA_PryOpen.PryEnableVehicle=true
+
+# Nível mínimo de Força necessário para arrombar portas de veículos. Mínimo = 0 Máximo = 10 Padrão = 3
+STA_PryOpen.PryLevelVehicle=3
+
+# Multiplicador de chance de sucesso para portas de veículos (aplicado após os bônus). Mínimo = 0.01 Máximo = 5.00 Padrão = 1.00
+STA_PryOpen.PryChanceMultiplierVehicle=1.0
+
+# Segundos necessários para tentar arrombar uma porta de veículo. Mínimo = 1 Máximo = 30 Padrão = 10
+STA_PryOpen.PryTimeVehicle=10
+
+# Define se os jogadores podem arrombar porta-malas de veículos.
+STA_PryOpen.PryEnableTrunk=true
+
+# Nível mínimo de Força necessário para arrombar porta-malas de veículos. Mínimo = 0 Máximo = 10 Padrão = 2
+STA_PryOpen.PryLevelTrunk=2
+
+# Multiplicador de chance de sucesso para porta-malas de veículos (aplicado após os bônus). Mínimo = 0.01 Máximo = 5.00 Padrão = 1.05
+STA_PryOpen.PryChanceMultiplierTrunk=1.05
+
+# Segundos necessários para tentar arrombar um porta-malas de veículo. Mínimo = 1 Máximo = 30 Padrão = 8
+STA_PryOpen.PryTimeTrunk=8
+
+# Percentual de chance de uma janela de construção quebrar após falhar ao tentar arrombar. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.30
+STA_PryOpen.PryChanceBreakWindow=0.3
+
+# Percentual de chance de uma janela de veículo quebrar após falhar ao tentar arrombar a porta. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.20
+STA_PryOpen.PryChanceBreakVehicleWindow=0.2
+
+# Percentual de chance de uma trava de porta de veículo quebrar após falhar ao tentar arrombar a porta. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.15
+STA_PryOpen.PryChanceBreakVehicleLock=0.15
+
+# Percentual de chance de ocorrer um ferimento na mão após falhar ao tentar arrombar algo. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.08
+STA_PryOpen.PryChanceInjury=0.08
+
+# Injury chance bonus or penalty for the Thick-Skinned or Thin-Skinned traits. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.05
+STA_PryOpen.PryBonusTraitSkin=0.05
+
+# Percentual de chance de o ferimento na mão ser um arranhão. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.65
+STA_PryOpen.PryChanceInjurySeverity01=0.65
+
+# Percentual de chance de o ferimento na mão ser um corte. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.30
+STA_PryOpen.PryChanceInjurySeverity02=0.3
+
+# Percentual de chance de o ferimento na mão ser uma ferida profunda. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.05
+STA_PryOpen.PryChanceInjurySeverity03=0.05
+
+# Quantidade de blocos (tiles) que o som do pé de cabra alcança e atrai zumbis. Mínimo = 5 Máximo = 100 Padrão = 15
+STA_PryOpen.PryNoiseRadius=15
+
+# Quantidade de blocos em que o ruído do pé de cabra é reduzido por nível de Furtividade. Mínimo = 0.00 Máximo = 10.00 Padrão = 0.50
+STA_PryOpen.PryBonusSkillSneak=0.5
+
+# Define se alarmes são desativados após arrombar algo com sucesso.
+STA_PryOpen.PryEnableAlarmSuccess=true
+
+# Ativa alarmes de veículos ou construções quando a chance de alarme é acionada (caso contrário, só disparam se a chance de alarme for acionada e o sistema já estiver habilitado).
+STA_PryOpen.PryEnableAlarmForce=true
+
+# Percentual de chance de um alarme ser disparado após falhar ao tentar arrombar algo. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.12
+STA_PryOpen.PryChanceAlarm=0.12
+
+# Reduz a chance de disparar alarmes a cada nível de Elétrica. Mínimo = 0.00 Máximo = 1.00 Padrão = 0.01
+STA_PryOpen.PryBonusSkillElectricity=0.01
+
+# Values for the base chance of items. <LINE>Min: 0.00 Max: 5.00 <LINE>Format as 'Base.Item:1.0' <LINE>Seperate items with ';'
+STA_PryOpen.PryToolItemsList=
+
+# Values for the base chance of item tags. <LINE>Min: 0.00 Max: 5.00 <LINE>Format as 'base:tag:1.0' <LINE>Seperate tags with ';'
+STA_PryOpen.PryToolTagsList=base:crowbar:1.0;
+
+# When enabled, upgrade material costs scale with container capacity. Larger containers require more materials. When disabled, all containers use the same base material cost per tier.
+StorageWorks.ScaledUpgradeCost=false
+
+# Required aiming level before Long gun animations activate. Mínimo = 0 Máximo = 10 Padrão = 0
+TacHold.AimingRequirement=0
+
+# Required aiming level before pistol animations activate. Mínimo = 0 Máximo = 10 Padrão = 0
+TacHold.PistolAimingRequirement=0
+
+# Base chance to spawn a vehicle in a zone. Default is -1 (uses vanilla by default). Spawn rate is slightly influenced by the vanilla Vehicle Spawn Rate setting. Mínimo = -1 Máximo = 100 Padrão = -1
+GamestaVehicleZones.spawnRate=-1
+
+# Base chance to spawn a vehicle in traffic jam zones. Default is -1 (uses default of 100%%). Spawn rate is slightly influenced by the vanilla Vehicle Spawn Rate setting. Mínimo = -1 Máximo = 100 Padrão = -1
+GamestaVehicleZones.spawnRateModifiedTrafficJams=-1
+
+# Controls how often corpses spawn in vehicles (default is 'Normal' or ~8%% per seat). Padrão=Normal
+    -- 1 = None
+    -- 2 = Rare
+    -- 3 = Normal
+    -- 4 = Common
+GamestaVehicleZones.vehicleCorpseDistribution=3
+
+# Whether or not the player can climb vehicles (true = you can climb cars).
+GamestaVehicleZones.climbVehicles=false
+
+# Whether cars have a chance to spawn in good condition regardless of other vehicle settings. Random 'Good' vehicles is a VANILLA feature, this removes them (true = removes randomly generated good condition, 'Good' vehicles).
+GamestaVehicleZones.noGoodCars=false
+
+# Whether explosive devices (and fire) can interact with vehicles (true = explosives/fire interact with vehicles).
+GamestaVehicleZones.interactBombVehicle=false
+
+# Whether cars spawn facing in random directions (true = scattered cars).
+GamestaVehicleZones.randomAngle=true
+
+# Whether the weather outside can affect players in vehicles; from breaking your windshield and having a hard time seeing to getting rained on with your window down (true = extra weather effects are enabled).
+GamestaVehicleZones.weatherEffects=true
+
+# Whether new traffic jams spawn in Louisville (true = more traffic jams).
+GamestaVehicleZones.trafficjamsLV=true
+
+# Whether new traffic jams spawn outside Louisville (true = more traffic jams).
+GamestaVehicleZones.trafficjamsExtra=true
+
+# Base chance to spawn a burnt vehicle in a zone. Default is -1 (uses vanilla by default). Spawn rate is slightly influenced by the vanilla Vehicle Spawn Rate setting. Mínimo = -1 Máximo = 100 Padrão = -1
+GamestaVehicleZones.spawnRateBurnt=-1
+
+# Controls how good condition vehicle parts are. -0.1 = disabled, 1.0 = perfect (higher for guaranteed), lower = worse. Mínimo = -0.10 Máximo = 1.30 Padrão = -0.10
+GamestaVehicleZones.baseVehicleQuality=-0.1
+
+# Chance that spawned vehicle parts are damaged. -1 means disabled, 100%% means every part is always damaged. Mínimo = -1 Máximo = 100 Padrão = -1
+GamestaVehicleZones.chanceToPartDamage=-1
+
+# Mínimo = 0.00 Máximo = 100.00 Padrão = 0.04
+JordanalSpawns.UmbrellaCorp_UnitChance=0.04
+
+# How many hours the batteries should last when fully charged Mínimo = 1.00 Máximo = 168.00 Padrão = 24.00
+FNVG_Options.ChargeLasts=24.0
+
+# Percentage spawn chance. Can be disabled by setting this to 0 Mínimo = 0.00 Máximo = 4.00 Padrão = 0.05
+FNVG_Options.AN_PVS7SpawnChance=0.05
+
+# Percentage spawn chance. Can be disabled by setting this to 0 Mínimo = 0.00 Máximo = 4.00 Padrão = 0.05
+FNVG_Options.AN_PVS14SpawnChance=0.05
+
+# Percentage spawn chance. Can be disabled by setting this to 0 Mínimo = 0.00 Máximo = 4.00 Padrão = 0.05
+FNVG_Options.AN_PVS15SpawnChance=0.05
+
+# Percentage spawn chance. Can be disabled by setting this to 0 Mínimo = 0.00 Máximo = 4.00 Padrão = 0.05
+FNVG_Options.GPNVG_18SpawnChance=0.05
+
+# Percentage spawn chance Mínimo = 0.00 Máximo = 4.00 Padrão = 0.10
+FNVG_Options.RhinoMountSpawnChance=0.1
+
+# Percentage spawn chance Mínimo = 0.00 Máximo = 4.00 Padrão = 0.10
+FNVG_Options.HeadMountSpawnChance=0.1
+
+# Percentage spawn chance Mínimo = 0.00 Máximo = 4.00 Padrão = 0.10
+FNVG_Options.CounterweightSpawnChance=0.1
+
+H_E_C_U.EmptyBox0=false
+
+H_E_C_U.ClothingCategoryDivider=false
+
+H_E_C_U.ClothingSelection=true
+
+# Mínimo = 0.01 Máximo = 100.00 Padrão = 1.00
+H_E_C_U.ClothingSpawnMult=1.0
+
+H_E_C_U.ClothingMoreSpawns=1
+
+H_E_C_U.ClothingMoreSpawnsCustom=
+
+H_E_C_U.EmptyBox0=false
+
+H_E_C_U.ZedsCategoryDivider=false
+
+H_E_C_U.ZedsCustomSpawn=true
+
+# Mínimo = 0.01 Máximo = 100.00 Padrão = 1.00
+H_E_C_U.ZedSpawnMult=1.0
+
+H_E_C_U.ZedsMoreSpawns=1
+
+H_E_C_U.ZedsMoreSpawnsCustom=
+
+H_E_C_U.ZedAttachedItems=true
+
+H_E_C_U.ZedAttachedItemsRifleCustom=
+
+H_E_C_U.ZedAttachedItemsRifleVanilla=true
+
+H_E_C_U.ZedAddedItems=true
+
+H_E_C_U.ZedAddedSounds=true
+
+H_E_C_U.EmptyBox0=false
+
+H_E_C_U.AttachmentsCategoryDivider=false
+
+H_E_C_U.BackpackBackSlot=true
+
+H_E_C_U.BeltSlots=true
+
+# Multiplier applied to bladder filling over time. Mínimo = 0.10 Máximo = 5.00 Padrão = 1.00
+NaturesCall.BladderRateMult=1.0
+
+# Multiplier applied to bowel filling over time. Mínimo = 0.10 Máximo = 5.00 Padrão = 1.00
+NaturesCall.BowelRateMult=1.0
+
+# Multiplier applied to chance-based accidents from fill pressure, overflow, and incontinence. Mínimo = 0.10 Máximo = 5.00 Padrão = 1.00
+NaturesCall.AccidentChanceMult=1.0
+
+# Multiplier applied to how much is released and how harsh the consequences are for non-forced accidents. Mínimo = 0.10 Máximo = 5.00 Padrão = 1.00
+NaturesCall.AccidentSeverityMult=1.0
+
+# Multiplier applied to wipe supply consumption when cleaning after relief and accidents. Mínimo = 0.10 Máximo = 5.00 Padrão = 1.00
+NaturesCall.WipeNeedMult=1.0
+
+# Multiplier applied to relief and wiping action duration. Mínimo = 0.10 Máximo = 5.00 Padrão = 1.00
+NaturesCall.WipeDurationMult=1.0
+
+# Multiplier applied to how quickly gut health improves or worsens from diet. Mínimo = 0.10 Máximo = 5.00 Padrão = 1.00
+NaturesCall.GutTrendMult=1.0
+
+# Multiplier applied to discomfort and unhappiness from wearing soiled clothing. Set to 0 to disable these penalties. Mínimo = 0.00 Máximo = 5.00 Padrão = 1.00
+NaturesCall.SmellPenaltyMult=1.0
+
+# Multiplier applied to zombie attraction radius from player soilage, dropped soiled items, exposed waste, and foul toilets. Set to 0 to disable smell-based attraction. Mínimo = 0.00 Máximo = 5.00 Padrão = 1.00
+NaturesCall.ZombieSmellRangeMult=1.0
+
+# Multiplier applied to unhappiness from using unflushed toilets and to nearby foul-toilet smell severity. Set to 0 to disable these penalties. Mínimo = 0.00 Máximo = 5.00 Padrão = 1.00
+NaturesCall.ToiletPenaltyMult=1.0
+
+# Multiplier applied to trait modifiers such as fill rates, control, soilage penalties, and accident scaling. Mínimo = 0.00 Máximo = 5.00 Padrão = 1.00
+NaturesCall.TraitIntensityMult=1.0
+
+# Adds 'Make Glass Pipe' recipe to 'Magazine: Murano Glass Manual'.
+B42Horticulture.LearnedRecipe=true
+
+# Chance that a police zombie drops a dossier page when killed. Police dossier requires 2 pages to assemble. Rewards: pistols, shotguns, ammo, police gear. Padrão=Normal (15%%)
+    -- 1 = High (30%%)
+    -- 2 = Normal (15%%)
+    -- 3 = Low (8%%)
+    -- 4 = Very Low (3%%)
+DeadMansDossier.DropChance_Police=2
+
+# Chance that a military zombie drops a dossier page when killed. Military dossier requires 3 pages to assemble. Rewards: assault rifles, ammo, camo gear, military backpack. Padrão=Normal (15%%)
+    -- 1 = High (30%%)
+    -- 2 = Normal (15%%)
+    -- 3 = Low (8%%)
+    -- 4 = Very Low (3%%)
+DeadMansDossier.DropChance_Military=2
+
+# Chance that a doctor or nurse zombie drops a dossier page when killed. Medical dossier requires 2 pages to assemble. Rewards: antibiotics, bandages, painkillers, surgical tools. Padrão=Normal (15%%)
+    -- 1 = High (30%%)
+    -- 2 = Normal (15%%)
+    -- 3 = Low (8%%)
+    -- 4 = Very Low (3%%)
+DeadMansDossier.DropChance_Medical=2
+
+# Chance that a firefighter zombie drops a dossier page when killed. Firefighter dossier requires 2 pages to assemble. Rewards: axe, sledgehammer, crowbar, fireman gear, blow torch. Padrão=Normal (15%%)
+    -- 1 = High (30%%)
+    -- 2 = Normal (15%%)
+    -- 3 = Low (8%%)
+    -- 4 = Very Low (3%%)
+DeadMansDossier.DropChance_Firefighter=2
+
+# Chance that a ranger zombie drops a dossier page when killed. Ranger dossier requires 2 pages to assemble. Rewards: hunting rifle, shotguns, knife, hatchet, ranger gear. Padrão=Normal (15%%)
+    -- 1 = High (30%%)
+    -- 2 = Normal (15%%)
+    -- 3 = Low (8%%)
+    -- 4 = Very Low (3%%)
+DeadMansDossier.DropChance_Ranger=2
+
+# How often dossier pages spawn inside world containers (police lockers, military storage, hospital cabinets, fire dept lockers). This is separate from zombie drops. Padrão=Uncommon (1x)
+    -- 1 = Common (2x)
+    -- 2 = Uncommon (1x)
+    -- 3 = Rare (0.4x)
+    -- 4 = Very Rare (0.15x)
+DeadMansDossier.ContainerSpawnRate=2
+
+# Multiplier applied to all stash reward drop chances. Generous doubles the chances, Minimal makes only the most common items drop. Padrão=Normal (1x)
+    -- 1 = Generous (2x)
+    -- 2 = Normal (1x)
+    -- 3 = Scarce (0.5x)
+    -- 4 = Minimal (0.1x)
+DeadMansDossier.RewardRarity=2
+
+# How close (in tiles) you must be to a stash location to collect the reward (5-50). Default: 15 tiles. Lower = harder to find, higher = easier. Players get color-coded proximity hints as they approach. Mínimo = 5 Máximo = 50 Padrão = 15
+DeadMansDossier.ProximityRadius=15
+
+# When enabled, stash rewards are loaded from the config file at Zomboid/Lua/DeadMansDossier_Rewards.cfg instead of using the built-in reward tables. The config file is auto-generated with defaults on first server start. Edit it to add, remove, or change reward items and their drop chances. The Reward Rarity multiplier still applies on top.
+DeadMansDossier.UseCustomRewards=false
+
+# Allows the Scamp Camper Trailer to spawn. Uncheck to disable camper spawns.
+FR_RVsOnly_UnblockCamperScamp=true
+
+# Allows Ford F700 and Isuzu NRR Box Trucks to spawn.
+FR_RVsOnly_UnblockBoxTrucks=true
+
+# Allows Semi-Van and Container trailers to spawn.
+FR_RVsOnly_UnblockSemiTrailers=true
+
+# Allows the Peterbilt 359 (Short, Med, Long) to spawn, for pulling semi trailers
+FR_RVsOnly_UnblockPeterbilt=true
+
+# Allows Medium and Large moving trailers to spawn.
+FR_RVsOnly_UnblockCarTrailers=true
+
+# Allows the Dodge Ram Moving Van variant to spawn.
+FR_RVsOnly_UnblockRamMoving=true
+
+# Allows the GM New Look Transit Bus to spawn.
+FR_RVsOnly_UnblockGMNewLook=true
+
+# Allows the Ford B700 Prison Bus variant to spawn.
+FR_RVsOnly_UnblockPrisonBus=true
+
+# Allows Long and Short School Bus variants to spawn.
+FR_RVsOnly_UnblockSchoolBuses=true
+
+# Allows Chevrolet Stepvans (Standard and Police) to spawn.
+FR_RVsOnly_UnblockStepvans=true
+
+# Allows standard Ford Econoline and Florist variants to spawn.
+FR_RVsOnly_UnblockEconolineVans=true
+
+# Allows the 1992 Chevy Astro van to spawn.
+FR_RVsOnly_UnblockAstroVan=true
+
+# Allows the Grumman LLV postal vehicle to spawn.
+FR_RVsOnly_UnblockPostalVan=true
+
+# Allows the Ford Econoline Ambulance to spawn.
+FR_RVsOnly_UnblockEconolineAmbulance=true
+
+# Allows the Ford F350 Ambulance to spawn.
+FR_RVsOnly_UnblockF350Ambulance=true
+
+# Allows the Pierce Fire Engine to spawn.
+FR_RVsOnly_UnblockFireTruck=true
+
+# Mínimo = 0.10 Máximo = 10.00 Padrão = 1.00
+HorseMod.WalkSpeed=1.0
+
+# Mínimo = 0.10 Máximo = 10.00 Padrão = 1.00
+HorseMod.GallopSpeed=1.0
+
+# Mínimo = 0.10 Máximo = 2.00 Padrão = 1.00
+HorseMod.StaminaMultiplier=1.0
+
+# If enabled, the claw machine will NOT load built-in prizes (only addons / external prizes).
+ProjectArcade.DisableDefaultPrizePool=false
+
+# Replaces vanilla arcade machines with a random Project Arcade arcade when the map loads.
+ProjectArcade.ReplaceVanillaArcadesOnLoad=true
+
+# Replaces vanilla pinball machines with a random Project Arcade pinball when the map loads.
+ProjectArcade.ReplaceVanillaPinballsOnLoad=true
+
+# Controls the volume of Project Arcade sound effects (0-100%%). Does not affect vanilla game audio. If you are ingame, must reload. Mínimo = 0 Máximo = 100 Padrão = 100
+ProjectArcade.SfxVolumePct=100
+
+# Disables only the cosmetic passive sounds on some machines
+ProjectArcade.DisableArcadeAmbientSound=false
+
+# Allows you to select the language used for announcements, such as when a new high score is achieved on the Punching Machine. Padrão=English
+    -- 1 = English
+    -- 2 = Spanish
+    -- 3 = Russian
+ProjectArcade.AnnouncementLanguage=1
+
+# Example: Base.SilverCoin. If different than Base.SilverCoin, Project Arcade won't inject default coin spawns.
+ProjectArcade.CurrencyFullType=Base.SilverCoin
+
+# 0 disables. 100 is default. Higher values increase spawn rates. Mínimo = 0 Máximo = 300 Padrão = 100
+ProjectArcade.CoinDistContainersPct=100
+
+# 0 disables. 100 is default. Higher values increase spawn rates. Mínimo = 0 Máximo = 300 Padrão = 100
+ProjectArcade.CoinDistZombiesPct=100
+
+# 0 disables. 100 is default. Higher values increase spawn rates. Mínimo = 0 Máximo = 300 Padrão = 100
+ProjectArcade.ROMDistPct=100
+
+# Enables additional information for debugging purposes.
+UsefulBarrels.DebugMode=false
+
+# Capacidade máxima do barril.
+# Aplicado apenas para novos barris, os já utilizados não são afetados. Mínimo = 1 Máximo = 9999 Padrão = 400
+UsefulBarrels.BarrelCapacity=400
+
+# Uma Chave de Tubo é necessária para destampar o barril.
+UsefulBarrels.RequirePipeWrench=true
+
+# Uma Mangueira de Borracha é necessária para retirar combustível do barril.
+UsefulBarrels.RequireHoseForTake=true
+
+# Um Funil é necessário para adicionar combustível ao barril.
+UsefulBarrels.RequireFunnelForFill=false
+
+# Acelera o enchimento de recipientes por uma porcentagem caso haja um Funil próximo.
+#  Não funciona se 'Exigir Funil' estiver desativado. Mínimo = 1.00 Máximo = 2.00 Padrão = 1.25
+UsefulBarrels.FunnelSpeedUpFillModifier=1.25
+
+# Acid, Alcohol, Blood, Gasoline, Dye...
+UsefulBarrels.AllowIndustrial=true
+
+# Gasoline
+UsefulBarrels.AllowFuel=true
+
+# Acid, Bleach, Cleaning Liquid...
+UsefulBarrels.AllowHazardous=true
+
+# Seltzer Water, Water, Tainted Water
+UsefulBarrels.AllowWater=true
+
+# Alcohol, Beer, Wine...
+UsefulBarrels.AllowAlcoholic=false
+
+# Blood, Beer, Coffee, Milk, Honey, Soda...
+UsefulBarrels.AllowBeverage=false
+
+# Alcohol
+UsefulBarrels.AllowMedical=false
+
+# Dye, Hair Dye, Wine
+UsefulBarrels.AllowColors=false
+
+# Dye
+UsefulBarrels.AllowDyes=false
+
+# Hair Dye
+UsefulBarrels.AllowHairDyes=false
+
+# No any fluids as for B42.4
+UsefulBarrels.AllowPaint=false
+
+# Potent Poison
+UsefulBarrels.AllowPoisons=false
+
+UsefulBarrels.EnableGeneratorRefuel=true
+
+UsefulBarrels.GeneratorRefuelRequiresHose=true
+
+UsefulBarrels.EnableCarRefuel=true
+
+UsefulBarrels.CarRefuelRequiresHose=true
+
+UsefulBarrels.EnableFillBarrelFromVehicles=true
+
+UsefulBarrels.FillBarrelFromVehiclesRequiresHose=true
+
+UsefulBarrels.InitialFluid=true
+
+# Whitespace separated list of fluids that can spawn in barrels.
+UsefulBarrels.InitialFluidPool=Acid Water TaintedWater Petrol Petrol Bleach PotentPoison
+
+# Max amount of initial fluid.
+# Won't be greater than the barrel capacity. Mínimo = 0 Máximo = 9999 Padrão = 54
+UsefulBarrels.InitialFluidMaxAmount=54
+
+# Spawn chance of initial fluid. Mínimo = 0.00 Máximo = 100.00 Padrão = 25.00
+UsefulBarrels.InitialFluidSpawnChance=25.0
+
+UsefulBarrels.RequireWeldingMask=true
+
+UsefulBarrels.RequireBlowTorch=true
+
+# Quando ativado, a água contaminada pode ser usada para limpar ataduras, retalhos de pano, jeans e couro.
+WashSmart.AllowTaintedWater=true
+
+# Unidades de água usadas por item ao lavar bandagens sujas, trapos, tiras de jeans e tiras de couro em uma fonte de água. Padrão: 4.0. Mínimo = 0.50 Máximo = 10.00 Padrão = 4.00
+WashSmart.BandageWaterPerItem=4.0
